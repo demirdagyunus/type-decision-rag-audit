@@ -1,0 +1,17 @@
+{
+  "model": "typesafe/jev-1.14",
+  "labels": {
+    "5abce9ca554299114383a193": "true",
+    "5a8eb63455429917b4a5bdb7": "true",
+    "5a8b19f45542996c9b8d5f9e": "true",
+    "5a8911ad554299515336129c": "true",
+    "5adc91865542994ed6169b93": "true",
+    "5ab278745542997061209617": "true",
+    "5ab492155542991779162ce3": "true",
+    "5a81a2055542990a1d231e2d": "true",
+    "5abce9ca554299114383a193#no-gold": "false",
+    "5a8eb63455429917b4a5bdb7#no-gold": "false",
+    "5a8b19f45542996c9b8d5f9e#no-gold": "false",
+    "5a8911ad554299515336129c#no-gold": "false"
+  }
+}

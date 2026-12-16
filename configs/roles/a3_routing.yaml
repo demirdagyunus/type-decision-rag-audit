@@ -1,0 +1,13 @@
+# A3 — Retrieval decision and query routing
+role: a3_routing
+seed: 42
+dev_size: 50
+test_size: 500
+# A3b: simple (NQ-open) vs multi_hop (HotpotQA). "unanswerable" lives in A4.
+a3b_per_class: 250
+permutation_orders: 2
+concurrency: 16
+warmup_calls: 20
+regression_subset: 100
+closed_book_model: qwen/qwen3-30b-a3b-instruct-2507
+em_match_threshold: 1.0

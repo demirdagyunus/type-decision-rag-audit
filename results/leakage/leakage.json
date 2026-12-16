@@ -1,0 +1,238 @@
+[
+  {
+    "dataset": "hotpotqa",
+    "settings": {
+      "pool": {
+        "n": 375,
+        "answerable": 300,
+        "gold_removed": 75,
+        "feature_means": {
+          "n_passages": {
+            "answerable": 10.0,
+            "gold_removed": 8.0
+          },
+          "context_chars": {
+            "answerable": 5718.3966666666665,
+            "gold_removed": 4798.64
+          },
+          "mean_passage_chars": {
+            "answerable": 571.8396666666666,
+            "gold_removed": 599.83
+          },
+          "q_coverage": {
+            "answerable": 0.9194010983569808,
+            "gold_removed": 0.7653387919270271
+          },
+          "max_passage_coverage": {
+            "answerable": 0.6627620500414618,
+            "gold_removed": 0.548281794458265
+          },
+          "mean_passage_coverage": {
+            "answerable": 0.4441660200910201,
+            "gold_removed": 0.4265908152305211
+          },
+          "tfidf_max": {
+            "answerable": 0.42548504364624523,
+            "gold_removed": 0.29878952302411316
+          },
+          "tfidf_mean": {
+            "answerable": 0.23751636309480162,
+            "gold_removed": 0.20447334266178224
+          },
+          "tfidf_concat": {
+            "answerable": 0.2758773717392542,
+            "gold_removed": 0.2255170188402956
+          }
+        },
+        "auroc": {
+          "count": 1.0,
+          "length": 1.0,
+          "count+length (artifacts only)": 1.0,
+          "overlap": 0.8203111111111111,
+          "tfidf": 0.8196888888888889,
+          "all surface": 1.0
+        }
+      },
+      "p5": {
+        "n": 375,
+        "answerable": 300,
+        "gold_removed": 75,
+        "feature_means": {
+          "n_passages": {
+            "answerable": 6.336666666666667,
+            "gold_removed": 3.453333333333333
+          },
+          "context_chars": {
+            "answerable": 3247.306666666667,
+            "gold_removed": 1842.3466666666666
+          },
+          "mean_passage_chars": {
+            "answerable": 508.2703373015873,
+            "gold_removed": 418.45855555555556
+          },
+          "q_coverage": {
+            "answerable": 0.8710518985371926,
+            "gold_removed": 0.5201858860094153
+          },
+          "max_passage_coverage": {
+            "answerable": 0.6516853304647422,
+            "gold_removed": 0.4057261649026355
+          },
+          "mean_passage_coverage": {
+            "answerable": 0.4754700683621027,
+            "gold_removed": 0.35745490059530677
+          },
+          "tfidf_max": {
+            "answerable": 0.4188778123924177,
+            "gold_removed": 0.23176392124132245
+          },
+          "tfidf_mean": {
+            "answerable": 0.26877309932945753,
+            "gold_removed": 0.1804285722223371
+          },
+          "tfidf_concat": {
+            "answerable": 0.3172665417000601,
+            "gold_removed": 0.19663705113673519
+          }
+        },
+        "auroc": {
+          "count": 0.7585999999999999,
+          "length": 0.7162222222222223,
+          "count+length (artifacts only)": 0.7374222222222222,
+          "overlap": 0.8720444444444445,
+          "tfidf": 0.8707777777777777,
+          "all surface": 0.8996
+        },
+        "jev_sufficiency_auroc": 0.9447555555555556,
+        "jev_sufficiency_auroc_ci95": [
+          0.9147220486111112,
+          0.9718268018018017
+        ],
+        "jev_n": 375,
+        "jev_auroc_within_count": 0.9276958016250795,
+        "jev_auroc_within_count_n": 256,
+        "cv_auroc_surface": 0.8996,
+        "cv_auroc_surface_plus_jev": 0.9523999999999999
+      }
+    },
+    "p5_reconstruction_mismatches": 0
+  },
+  {
+    "dataset": "2wiki",
+    "settings": {
+      "pool": {
+        "n": 375,
+        "answerable": 300,
+        "gold_removed": 75,
+        "feature_means": {
+          "n_passages": {
+            "answerable": 10.0,
+            "gold_removed": 7.493333333333333
+          },
+          "context_chars": {
+            "answerable": 3747.3166666666666,
+            "gold_removed": 2596.6666666666665
+          },
+          "mean_passage_chars": {
+            "answerable": 374.7316666666667,
+            "gold_removed": 340.86555555555555
+          },
+          "q_coverage": {
+            "answerable": 0.8636559644059645,
+            "gold_removed": 0.6084497354497355
+          },
+          "max_passage_coverage": {
+            "answerable": 0.57901443001443,
+            "gold_removed": 0.43689947089947084
+          },
+          "mean_passage_coverage": {
+            "answerable": 0.3185241221741222,
+            "gold_removed": 0.28883134920634923
+          },
+          "tfidf_max": {
+            "answerable": 0.44008544461907007,
+            "gold_removed": 0.25878639706267
+          },
+          "tfidf_mean": {
+            "answerable": 0.17186399632425226,
+            "gold_removed": 0.14049676013272003
+          },
+          "tfidf_concat": {
+            "answerable": 0.2677816518237116,
+            "gold_removed": 0.18036443257677168
+          }
+        },
+        "auroc": {
+          "count": 1.0,
+          "length": 1.0,
+          "count+length (artifacts only)": 1.0,
+          "overlap": 0.8777999999999999,
+          "tfidf": 0.89,
+          "all surface": 1.0
+        }
+      },
+      "p5": {
+        "n": 375,
+        "answerable": 300,
+        "gold_removed": 75,
+        "feature_means": {
+          "n_passages": {
+            "answerable": 5.576666666666667,
+            "gold_removed": 2.1466666666666665
+          },
+          "context_chars": {
+            "answerable": 2420.6566666666668,
+            "gold_removed": 954.0933333333334
+          },
+          "mean_passage_chars": {
+            "answerable": 473.6945608465608,
+            "gold_removed": 267.3955238095238
+          },
+          "q_coverage": {
+            "answerable": 0.7832631072631072,
+            "gold_removed": 0.36052380952380947
+          },
+          "max_passage_coverage": {
+            "answerable": 0.5772366522366522,
+            "gold_removed": 0.3144867724867725
+          },
+          "mean_passage_coverage": {
+            "answerable": 0.3993364586912206,
+            "gold_removed": 0.275198223733938
+          },
+          "tfidf_max": {
+            "answerable": 0.4395637353048172,
+            "gold_removed": 0.18621016783209057
+          },
+          "tfidf_mean": {
+            "answerable": 0.2402591353105769,
+            "gold_removed": 0.1442945657172348
+          },
+          "tfidf_concat": {
+            "answerable": 0.3101097368496526,
+            "gold_removed": 0.15382082780840733
+          }
+        },
+        "auroc": {
+          "count": 0.8393333333333334,
+          "length": 0.8347333333333334,
+          "count+length (artifacts only)": 0.8438888888888889,
+          "overlap": 0.9198666666666666,
+          "tfidf": 0.9162222222222222,
+          "all surface": 0.9401333333333334
+        },
+        "jev_sufficiency_auroc": 0.9596888888888889,
+        "jev_sufficiency_auroc_ci95": [
+          0.9394629089301504,
+          0.977574374623267
+        ],
+        "jev_n": 375,
+        "jev_auroc_within_count": 0.8873561587172916,
+        "jev_auroc_within_count_n": 279,
+        "cv_auroc_surface": 0.9401333333333334,
+        "cv_auroc_surface_plus_jev": 0.9790222222222222
+      }
+    },
+    "p5_reconstruction_mismatches": 0
+  }
+]

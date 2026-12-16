@@ -1,0 +1,590 @@
+{
+  "dataset": "2wiki",
+  "run_id": "cx_calib-2wiki-dev-20261020-053951",
+  "dev_answerable": 50,
+  "dev_removed": 15,
+  "rules": [
+    {
+      "rule": "relevance",
+      "mean_recall": 0.8425,
+      "all_gold_rate": 0.66
+    },
+    {
+      "rule": "max",
+      "mean_recall": 0.8075,
+      "all_gold_rate": 0.61
+    },
+    {
+      "rule": "mean",
+      "mean_recall": 0.825,
+      "all_gold_rate": 0.63
+    }
+  ],
+  "grid": [
+    {
+      "top_k": 5,
+      "filter": 0.2,
+      "em": 0.24,
+      "f1": 0.4601501831501832,
+      "all_gold_rate": 0.46,
+      "context_tokens": 259.26,
+      "prompt": "standard"
+    },
+    {
+      "top_k": 5,
+      "filter": 0.3,
+      "em": 0.22,
+      "f1": 0.3951025641025641,
+      "all_gold_rate": 0.4,
+      "context_tokens": 206.82,
+      "prompt": "standard"
+    },
+    {
+      "top_k": 5,
+      "filter": 0.4,
+      "em": 0.24,
+      "f1": 0.39843589743589747,
+      "all_gold_rate": 0.32,
+      "context_tokens": 167.52,
+      "prompt": "standard"
+    },
+    {
+      "top_k": 5,
+      "filter": 0.5,
+      "em": 0.22,
+      "f1": 0.3484358974358975,
+      "all_gold_rate": 0.3,
+      "context_tokens": 140.26,
+      "prompt": "standard"
+    },
+    {
+      "top_k": 8,
+      "filter": 0.2,
+      "em": 0.36,
+      "f1": 0.55431893837157,
+      "all_gold_rate": 0.68,
+      "context_tokens": 349.84,
+      "prompt": "standard"
+    },
+    {
+      "top_k": 8,
+      "filter": 0.3,
+      "em": 0.3,
+      "f1": 0.47355703360966517,
+      "all_gold_rate": 0.5,
+      "context_tokens": 266.78,
+      "prompt": "standard"
+    },
+    {
+      "top_k": 8,
+      "filter": 0.4,
+      "em": 0.3,
+      "f1": 0.45165227170490324,
+      "all_gold_rate": 0.4,
+      "context_tokens": 204.38,
+      "prompt": "standard"
+    },
+    {
+      "top_k": 8,
+      "filter": 0.5,
+      "em": 0.3,
+      "f1": 0.42387449392712545,
+      "all_gold_rate": 0.36,
+      "context_tokens": 167.2,
+      "prompt": "standard"
+    },
+    {
+      "top_k": 10,
+      "filter": 0.2,
+      "em": 0.38,
+      "f1": 0.5736840177366492,
+      "all_gold_rate": 0.82,
+      "context_tokens": 378.5,
+      "prompt": "standard"
+    },
+    {
+      "top_k": 10,
+      "filter": 0.3,
+      "em": 0.34,
+      "f1": 0.5091125891652207,
+      "all_gold_rate": 0.6,
+      "context_tokens": 292.78,
+      "prompt": "standard"
+    },
+    {
+      "top_k": 10,
+      "filter": 0.4,
+      "em": 0.36,
+      "f1": 0.5072078272604589,
+      "all_gold_rate": 0.44,
+      "context_tokens": 220.42,
+      "prompt": "standard"
+    },
+    {
+      "top_k": 10,
+      "filter": 0.5,
+      "em": 0.34,
+      "f1": 0.45720782726045883,
+      "all_gold_rate": 0.4,
+      "context_tokens": 179.92,
+      "prompt": "standard"
+    },
+    {
+      "top_k": 5,
+      "filter": 0.2,
+      "em": 0.16,
+      "f1": 0.3543341658341659,
+      "all_gold_rate": 0.54,
+      "context_tokens": 413.74,
+      "prompt": "bridge"
+    },
+    {
+      "top_k": 5,
+      "filter": 0.3,
+      "em": 0.16,
+      "f1": 0.36669780219780224,
+      "all_gold_rate": 0.52,
+      "context_tokens": 367.88,
+      "prompt": "bridge"
+    },
+    {
+      "top_k": 5,
+      "filter": 0.4,
+      "em": 0.18,
+      "f1": 0.37526923076923074,
+      "all_gold_rate": 0.5,
+      "context_tokens": 346.34,
+      "prompt": "bridge"
+    },
+    {
+      "top_k": 5,
+      "filter": 0.5,
+      "em": 0.24,
+      "f1": 0.4086025641025641,
+      "all_gold_rate": 0.46,
+      "context_tokens": 310.18,
+      "prompt": "bridge"
+    },
+    {
+      "top_k": 8,
+      "filter": 0.2,
+      "em": 0.34,
+      "f1": 0.45959240759240755,
+      "all_gold_rate": 0.78,
+      "context_tokens": 598.2,
+      "prompt": "bridge"
+    },
+    {
+      "top_k": 8,
+      "filter": 0.3,
+      "em": 0.34,
+      "f1": 0.5049084249084249,
+      "all_gold_rate": 0.76,
+      "context_tokens": 513.04,
+      "prompt": "bridge"
+    },
+    {
+      "top_k": 8,
+      "filter": 0.4,
+      "em": 0.36,
+      "f1": 0.5336941391941392,
+      "all_gold_rate": 0.74,
+      "context_tokens": 476.38,
+      "prompt": "bridge"
+    },
+    {
+      "top_k": 8,
+      "filter": 0.5,
+      "em": 0.4,
+      "f1": 0.5470274725274725,
+      "all_gold_rate": 0.7,
+      "context_tokens": 422.56,
+      "prompt": "bridge"
+    },
+    {
+      "top_k": 10,
+      "filter": 0.2,
+      "em": 0.34,
+      "f1": 0.47386591186591187,
+      "all_gold_rate": 1.0,
+      "context_tokens": 704.0,
+      "prompt": "bridge"
+    },
+    {
+      "top_k": 10,
+      "filter": 0.3,
+      "em": 0.36,
+      "f1": 0.5391819291819292,
+      "all_gold_rate": 0.98,
+      "context_tokens": 602.78,
+      "prompt": "bridge"
+    },
+    {
+      "top_k": 10,
+      "filter": 0.4,
+      "em": 0.38,
+      "f1": 0.5688644688644688,
+      "all_gold_rate": 0.96,
+      "context_tokens": 551.64,
+      "prompt": "bridge"
+    },
+    {
+      "top_k": 10,
+      "filter": 0.5,
+      "em": 0.44,
+      "f1": 0.5870274725274726,
+      "all_gold_rate": 0.92,
+      "context_tokens": 478.82,
+      "prompt": "bridge"
+    }
+  ],
+  "abstain": [
+    {
+      "threshold": 0.1,
+      "true_abstention": 0.8,
+      "false_abstention": 0.06,
+      "youden": 0.74
+    },
+    {
+      "threshold": 0.15,
+      "true_abstention": 0.9333333333333333,
+      "false_abstention": 0.1,
+      "youden": 0.8333333333333334
+    },
+    {
+      "threshold": 0.2,
+      "true_abstention": 0.9333333333333333,
+      "false_abstention": 0.12,
+      "youden": 0.8133333333333334
+    },
+    {
+      "threshold": 0.25,
+      "true_abstention": 0.9333333333333333,
+      "false_abstention": 0.12,
+      "youden": 0.8133333333333334
+    },
+    {
+      "threshold": 0.3,
+      "true_abstention": 1.0,
+      "false_abstention": 0.12,
+      "youden": 0.88
+    },
+    {
+      "threshold": 0.35,
+      "true_abstention": 1.0,
+      "false_abstention": 0.14,
+      "youden": 0.86
+    },
+    {
+      "threshold": 0.4,
+      "true_abstention": 1.0,
+      "false_abstention": 0.14,
+      "youden": 0.86
+    },
+    {
+      "threshold": 0.45,
+      "true_abstention": 1.0,
+      "false_abstention": 0.18,
+      "youden": 0.8200000000000001
+    },
+    {
+      "threshold": 0.5,
+      "true_abstention": 1.0,
+      "false_abstention": 0.18,
+      "youden": 0.8200000000000001
+    },
+    {
+      "threshold": 0.55,
+      "true_abstention": 1.0,
+      "false_abstention": 0.18,
+      "youden": 0.8200000000000001
+    },
+    {
+      "threshold": 0.6,
+      "true_abstention": 1.0,
+      "false_abstention": 0.18,
+      "youden": 0.8200000000000001
+    },
+    {
+      "threshold": 0.65,
+      "true_abstention": 1.0,
+      "false_abstention": 0.18,
+      "youden": 0.8200000000000001
+    },
+    {
+      "threshold": 0.7,
+      "true_abstention": 1.0,
+      "false_abstention": 0.18,
+      "youden": 0.8200000000000001
+    }
+  ],
+  "em_small": 0.44,
+  "em_large": 0.62,
+  "route_sweeps": {
+    "tier": [
+      {
+        "question": "tier",
+        "threshold": 0.0,
+        "em": 0.62,
+        "large_share": 1.0
+      },
+      {
+        "question": "tier",
+        "threshold": 0.05,
+        "em": 0.5,
+        "large_share": 0.5
+      },
+      {
+        "question": "tier",
+        "threshold": 0.1,
+        "em": 0.42,
+        "large_share": 0.36
+      },
+      {
+        "question": "tier",
+        "threshold": 0.15,
+        "em": 0.42,
+        "large_share": 0.26
+      },
+      {
+        "question": "tier",
+        "threshold": 0.2,
+        "em": 0.42,
+        "large_share": 0.22
+      },
+      {
+        "question": "tier",
+        "threshold": 0.25,
+        "em": 0.4,
+        "large_share": 0.2
+      },
+      {
+        "question": "tier",
+        "threshold": 0.3,
+        "em": 0.4,
+        "large_share": 0.18
+      },
+      {
+        "question": "tier",
+        "threshold": 0.35,
+        "em": 0.42,
+        "large_share": 0.12
+      },
+      {
+        "question": "tier",
+        "threshold": 0.4,
+        "em": 0.42,
+        "large_share": 0.12
+      },
+      {
+        "question": "tier",
+        "threshold": 0.45,
+        "em": 0.42,
+        "large_share": 0.12
+      },
+      {
+        "question": "tier",
+        "threshold": 0.5,
+        "em": 0.42,
+        "large_share": 0.12
+      },
+      {
+        "question": "tier",
+        "threshold": 0.55,
+        "em": 0.42,
+        "large_share": 0.1
+      },
+      {
+        "question": "tier",
+        "threshold": 0.6,
+        "em": 0.44,
+        "large_share": 0.08
+      },
+      {
+        "question": "tier",
+        "threshold": 0.65,
+        "em": 0.44,
+        "large_share": 0.06
+      },
+      {
+        "question": "tier",
+        "threshold": 0.7,
+        "em": 0.44,
+        "large_share": 0.04
+      },
+      {
+        "question": "tier",
+        "threshold": 0.75,
+        "em": 0.44,
+        "large_share": 0.02
+      },
+      {
+        "question": "tier",
+        "threshold": 0.8,
+        "em": 0.44,
+        "large_share": 0.0
+      },
+      {
+        "question": "tier",
+        "threshold": 0.85,
+        "em": 0.44,
+        "large_share": 0.0
+      },
+      {
+        "question": "tier",
+        "threshold": 0.9,
+        "em": 0.44,
+        "large_share": 0.0
+      },
+      {
+        "question": "tier",
+        "threshold": 0.95,
+        "em": 0.44,
+        "large_share": 0.0
+      },
+      {
+        "question": "tier",
+        "threshold": 1.0,
+        "em": 0.44,
+        "large_share": 0.0
+      }
+    ],
+    "multi_hop": [
+      {
+        "question": "multi_hop",
+        "threshold": 0.0,
+        "em": 0.62,
+        "large_share": 1.0
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.05,
+        "em": 0.62,
+        "large_share": 1.0
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.1,
+        "em": 0.62,
+        "large_share": 1.0
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.15,
+        "em": 0.62,
+        "large_share": 1.0
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.2,
+        "em": 0.62,
+        "large_share": 1.0
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.25,
+        "em": 0.6,
+        "large_share": 0.98
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.3,
+        "em": 0.6,
+        "large_share": 0.98
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.35,
+        "em": 0.6,
+        "large_share": 0.96
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.4,
+        "em": 0.6,
+        "large_share": 0.96
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.45,
+        "em": 0.6,
+        "large_share": 0.94
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.5,
+        "em": 0.58,
+        "large_share": 0.9
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.55,
+        "em": 0.58,
+        "large_share": 0.88
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.6,
+        "em": 0.58,
+        "large_share": 0.84
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.65,
+        "em": 0.58,
+        "large_share": 0.78
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.7,
+        "em": 0.56,
+        "large_share": 0.72
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.75,
+        "em": 0.56,
+        "large_share": 0.68
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.8,
+        "em": 0.58,
+        "large_share": 0.6
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.85,
+        "em": 0.56,
+        "large_share": 0.56
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.9,
+        "em": 0.48,
+        "large_share": 0.38
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.95,
+        "em": 0.42,
+        "large_share": 0.24
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 1.0,
+        "em": 0.44,
+        "large_share": 0.0
+      }
+    ]
+  },
+  "chosen": {
+    "combine": "relevance",
+    "top_k": 10,
+    "filter": 0.5,
+    "filter_prompt": "bridge",
+    "abstain": 0.3,
+    "route_question": "multi_hop",
+    "route_large": 0.45
+  }
+}

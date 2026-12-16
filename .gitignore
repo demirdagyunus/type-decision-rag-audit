@@ -1,0 +1,36 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+.env
+.env.*
+!.env.example
+
+# Datasets, candidate caches and raw call logs are not tracked (large; rebuilt or
+# released separately). results/ holds the small summaries that the paper's figures
+# and tables read, so it is tracked.
+data/
+runs/
+cache/
+*.tar.gz
+*.tar.gz.sha256
+
+# Run logs hold local paths; summaries in results/ carry the numbers
+logs/
+*.log
+
+# OS files
+.DS_Store
+
+# Model weights downloaded at runtime
+models/
+*.pt
+*.bin
+*.safetensors
+
+# Earlier result snapshot and internal writing notes (not used by the paper's scripts)
+results/_v2_2026-11-26/
+results/YAZIM_NOTLARI.md

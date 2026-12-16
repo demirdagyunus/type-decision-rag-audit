@@ -1,0 +1,9 @@
+# A2 — Relevance filtering (context pruning)
+role: a2_filter
+seed: 42
+dev_size: 50
+test_size: 500
+thresholds: [0.3, 0.5, 0.7]
+concurrency: 16
+warmup_calls: 20
+regression_subset: 100

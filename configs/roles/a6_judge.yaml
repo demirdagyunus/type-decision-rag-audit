@@ -1,0 +1,9 @@
+# A6 — Offline judge. Reuses A2 (relevance) and A5 (faithfulness) calls and adds a frontier judge.
+role: a6_judge
+seed: 42
+relevance_queries: 200         # HotpotQA, 10 passages each
+graded_dataset: trec-covid     # 0/1/2 qrels for Spearman
+faithfulness_answers: 200      # RAGTruth
+concurrency: 8
+m2_samples: 5                  # self-consistency calls per item for the frontier judge
+warmup_calls: 20

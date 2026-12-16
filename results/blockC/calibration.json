@@ -1,0 +1,651 @@
+{
+  "run_id": "c_calib-dev-20261020-014139",
+  "questions": 40,
+  "top_k": 8,
+  "rules": [
+    {
+      "rule": "relevance",
+      "mean_recall": 0.8875,
+      "all_gold_rate": 0.775
+    },
+    {
+      "rule": "max",
+      "mean_recall": 0.85,
+      "all_gold_rate": 0.7
+    },
+    {
+      "rule": "mean",
+      "mean_recall": 0.8625,
+      "all_gold_rate": 0.725
+    }
+  ],
+  "chosen_rule": "relevance",
+  "em_small": 0.5,
+  "em_large": 0.6,
+  "route_sweeps": {
+    "tier": [
+      {
+        "question": "tier",
+        "threshold": 0.0,
+        "em": 0.6,
+        "large_share": 1.0
+      },
+      {
+        "question": "tier",
+        "threshold": 0.05,
+        "em": 0.5,
+        "large_share": 0.35
+      },
+      {
+        "question": "tier",
+        "threshold": 0.1,
+        "em": 0.5,
+        "large_share": 0.2
+      },
+      {
+        "question": "tier",
+        "threshold": 0.15,
+        "em": 0.5,
+        "large_share": 0.15
+      },
+      {
+        "question": "tier",
+        "threshold": 0.2,
+        "em": 0.5,
+        "large_share": 0.15
+      },
+      {
+        "question": "tier",
+        "threshold": 0.25,
+        "em": 0.5,
+        "large_share": 0.15
+      },
+      {
+        "question": "tier",
+        "threshold": 0.3,
+        "em": 0.5,
+        "large_share": 0.125
+      },
+      {
+        "question": "tier",
+        "threshold": 0.35,
+        "em": 0.5,
+        "large_share": 0.1
+      },
+      {
+        "question": "tier",
+        "threshold": 0.4,
+        "em": 0.5,
+        "large_share": 0.075
+      },
+      {
+        "question": "tier",
+        "threshold": 0.45,
+        "em": 0.5,
+        "large_share": 0.075
+      },
+      {
+        "question": "tier",
+        "threshold": 0.5,
+        "em": 0.5,
+        "large_share": 0.075
+      },
+      {
+        "question": "tier",
+        "threshold": 0.55,
+        "em": 0.5,
+        "large_share": 0.05
+      },
+      {
+        "question": "tier",
+        "threshold": 0.6,
+        "em": 0.5,
+        "large_share": 0.05
+      },
+      {
+        "question": "tier",
+        "threshold": 0.65,
+        "em": 0.5,
+        "large_share": 0.0
+      },
+      {
+        "question": "tier",
+        "threshold": 0.7,
+        "em": 0.5,
+        "large_share": 0.0
+      },
+      {
+        "question": "tier",
+        "threshold": 0.75,
+        "em": 0.5,
+        "large_share": 0.0
+      },
+      {
+        "question": "tier",
+        "threshold": 0.8,
+        "em": 0.5,
+        "large_share": 0.0
+      },
+      {
+        "question": "tier",
+        "threshold": 0.85,
+        "em": 0.5,
+        "large_share": 0.0
+      },
+      {
+        "question": "tier",
+        "threshold": 0.9,
+        "em": 0.5,
+        "large_share": 0.0
+      },
+      {
+        "question": "tier",
+        "threshold": 0.95,
+        "em": 0.5,
+        "large_share": 0.0
+      },
+      {
+        "question": "tier",
+        "threshold": 1.0,
+        "em": 0.5,
+        "large_share": 0.0
+      }
+    ],
+    "multi_hop": [
+      {
+        "question": "multi_hop",
+        "threshold": 0.0,
+        "em": 0.6,
+        "large_share": 1.0
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.05,
+        "em": 0.6,
+        "large_share": 0.975
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.1,
+        "em": 0.6,
+        "large_share": 0.95
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.15,
+        "em": 0.6,
+        "large_share": 0.9
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.2,
+        "em": 0.575,
+        "large_share": 0.875
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.25,
+        "em": 0.575,
+        "large_share": 0.825
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.3,
+        "em": 0.575,
+        "large_share": 0.8
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.35,
+        "em": 0.575,
+        "large_share": 0.8
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.4,
+        "em": 0.575,
+        "large_share": 0.75
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.45,
+        "em": 0.575,
+        "large_share": 0.75
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.5,
+        "em": 0.575,
+        "large_share": 0.7
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.55,
+        "em": 0.575,
+        "large_share": 0.675
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.6,
+        "em": 0.575,
+        "large_share": 0.65
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.65,
+        "em": 0.55,
+        "large_share": 0.625
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.7,
+        "em": 0.55,
+        "large_share": 0.6
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.75,
+        "em": 0.55,
+        "large_share": 0.575
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.8,
+        "em": 0.525,
+        "large_share": 0.5
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.85,
+        "em": 0.5,
+        "large_share": 0.4
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.9,
+        "em": 0.475,
+        "large_share": 0.275
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 0.95,
+        "em": 0.475,
+        "large_share": 0.125
+      },
+      {
+        "question": "multi_hop",
+        "threshold": 1.0,
+        "em": 0.5,
+        "large_share": 0.0
+      }
+    ]
+  },
+  "chosen_route": {
+    "question": "multi_hop",
+    "threshold": 0.15,
+    "em": 0.6,
+    "large_share": 0.9
+  },
+  "dev_questions": [
+    {
+      "example_id": "5a777ca855429949eeb29e6a",
+      "p_large": {
+        "tier": 0.08,
+        "multi_hop": 0.79
+      },
+      "em_small": 0.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5a8f5bb45542992414482a77",
+      "p_large": {
+        "tier": 0.07,
+        "multi_hop": 0.89
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5adbd3405542994650320bf8",
+      "p_large": {
+        "tier": 0.11,
+        "multi_hop": 0.55
+      },
+      "em_small": 0.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5ae1e1e55542997f29b3c15e",
+      "p_large": {
+        "tier": 0.0,
+        "multi_hop": 0.64
+      },
+      "em_small": 0.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5a8ba761554299240d9c2066",
+      "p_large": {
+        "tier": 0.62,
+        "multi_hop": 0.96
+      },
+      "em_small": 0.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5ae09d6155429945ae9593d4",
+      "p_large": {
+        "tier": 0.0,
+        "multi_hop": 0.2
+      },
+      "em_small": 0.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5a8530cc5542992a431d1aeb",
+      "p_large": {
+        "tier": 0.02,
+        "multi_hop": 0.8
+      },
+      "em_small": 1.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5a77ba6c55429967ab10524c",
+      "p_large": {
+        "tier": 0.04,
+        "multi_hop": 0.96
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5a7b1bb5554299042af8f6d4",
+      "p_large": {
+        "tier": 0.53,
+        "multi_hop": 0.88
+      },
+      "em_small": 0.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5a774e9c55429972597f14f3",
+      "p_large": {
+        "tier": 0.37,
+        "multi_hop": 0.9
+      },
+      "em_small": 0.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5ae141475542997b2ef7d185",
+      "p_large": {
+        "tier": 0.01,
+        "multi_hop": 0.88
+      },
+      "em_small": 0.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5ac0aab35542992a796ded5c",
+      "p_large": {
+        "tier": 0.05,
+        "multi_hop": 0.36
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5a77a7695542997042120ac4",
+      "p_large": {
+        "tier": 0.6,
+        "multi_hop": 0.92
+      },
+      "em_small": 0.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5ae6795855429908198fa5e4",
+      "p_large": {
+        "tier": 0.01,
+        "multi_hop": 0.74
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5a8485fa5542992a431d1a41",
+      "p_large": {
+        "tier": 0.06,
+        "multi_hop": 0.92
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5ae2295c554299495565da13",
+      "p_large": {
+        "tier": 0.04,
+        "multi_hop": 0.23
+      },
+      "em_small": 0.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5abfdfcb5542997d642958fe",
+      "p_large": {
+        "tier": 0.01,
+        "multi_hop": 0.97
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5a80e47d55429938b6142238",
+      "p_large": {
+        "tier": 0.03,
+        "multi_hop": 0.95
+      },
+      "em_small": 1.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5ac3e22d5542997ea680c976",
+      "p_large": {
+        "tier": 0.03,
+        "multi_hop": 0.66
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5a829fab55429954d2e2eb83",
+      "p_large": {
+        "tier": 0.0,
+        "multi_hop": 0.05
+      },
+      "em_small": 0.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5abf931f5542990832d3a158",
+      "p_large": {
+        "tier": 0.0,
+        "multi_hop": 0.11
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5ae655845542991bbc9760c3",
+      "p_large": {
+        "tier": 0.0,
+        "multi_hop": 0.46
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5a8888e35542997e5c09a5f6",
+      "p_large": {
+        "tier": 0.0,
+        "multi_hop": 0.18
+      },
+      "em_small": 0.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5ae236da5542994d89d5b397",
+      "p_large": {
+        "tier": 0.04,
+        "multi_hop": 0.91
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5a7652435542992d0ec060a5",
+      "p_large": {
+        "tier": 0.0,
+        "multi_hop": 0.35
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5a90605d5542995651fb514d",
+      "p_large": {
+        "tier": 0.3,
+        "multi_hop": 0.93
+      },
+      "em_small": 0.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5a8393665542990548d0b1ea",
+      "p_large": {
+        "tier": 0.0,
+        "multi_hop": 0.75
+      },
+      "em_small": 0.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5ac531ea5542994611c8b419",
+      "p_large": {
+        "tier": 0.28,
+        "multi_hop": 0.13
+      },
+      "em_small": 0.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5ab3b42c5542992ade7c6e4f",
+      "p_large": {
+        "tier": 0.06,
+        "multi_hop": 0.94
+      },
+      "em_small": 0.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5a77863555429949eeb29ec6",
+      "p_large": {
+        "tier": 0.04,
+        "multi_hop": 0.89
+      },
+      "em_small": 0.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5a7c221f554299683c1c62d2",
+      "p_large": {
+        "tier": 0.01,
+        "multi_hop": 0.76
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5adf8ad25542993344016ce7",
+      "p_large": {
+        "tier": 0.0,
+        "multi_hop": 0.27
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5ae52c0f5542992663a4f12e",
+      "p_large": {
+        "tier": 0.0,
+        "multi_hop": 0.04
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5a7e3b585542995ed0d166df",
+      "p_large": {
+        "tier": 0.01,
+        "multi_hop": 0.83
+      },
+      "em_small": 0.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5a78c7db55429974737f7882",
+      "p_large": {
+        "tier": 0.08,
+        "multi_hop": 0.89
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5a8622ae554299211dda2a7e",
+      "p_large": {
+        "tier": 0.1,
+        "multi_hop": 0.52
+      },
+      "em_small": 0.0,
+      "em_large": 0.0
+    },
+    {
+      "example_id": "5a8bd2965542997f31a41dd1",
+      "p_large": {
+        "tier": 0.01,
+        "multi_hop": 0.97
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5adcfba05542990d50227d83",
+      "p_large": {
+        "tier": 0.03,
+        "multi_hop": 0.83
+      },
+      "em_small": 0.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5ab3af70554299233954ff81",
+      "p_large": {
+        "tier": 0.01,
+        "multi_hop": 0.47
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    },
+    {
+      "example_id": "5abdbabe5542993f32c2a028",
+      "p_large": {
+        "tier": 0.0,
+        "multi_hop": 0.84
+      },
+      "em_small": 1.0,
+      "em_large": 1.0
+    }
+  ]
+}

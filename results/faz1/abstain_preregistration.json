@@ -1,0 +1,12 @@
+{
+  "written": "2026-11-27",
+  "dev_answerable": 200,
+  "dev_unanswerable": 75,
+  "seed": 42,
+  "grid": {"start": 0.0, "stop": 1.0, "step": 0.01},
+  "max_false_abstention": 0.05,
+  "objective": "max true_abstention",
+  "tie_break": "lowest threshold",
+  "invalid_probability": "does not abstain",
+  "settings": {"hotpotqa": ["original", "hotpotqa"], "2wiki": ["2wiki"]}
+}

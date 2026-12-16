@@ -1,0 +1,14 @@
+# A5 — Groundedness / faithfulness
+role: a5_groundedness
+seed: 42
+dev_size: 50
+test_size: 500                 # balanced hallucinated / clean, stratified by task_type
+fanout: true                   # all claims of one answer in a single request
+pointwise_check_claims: 100   # dev claims also run pointwise, to measure fan-out agreement
+thresholds: [0.5]
+concurrency: 16
+warmup_calls: 20
+regression_subset: 100
+# K3 go/no-go reference
+k3_recall_min: 0.80
+k3_false_alarm_max: 0.10

@@ -1,0 +1,16 @@
+# A1 — Reranking
+role: a1_rerank
+seed: 42
+dev_size: 50
+test_size: 200
+top_k: 50
+retrievers: [bm25, dense]
+concurrency: 16
+warmup_calls: 20
+# TREC-COVID has only 50 queries total; MS MARCO is out of scope for phase 1.
+datasets:
+  - {name: scifact, dev: 50, test: 200}
+  - {name: nfcorpus, dev: 50, test: 200}
+  - {name: fiqa, dev: 50, test: 200}
+  - {name: trec-covid, dev: 10, test: 40}
+regression_subset: 100

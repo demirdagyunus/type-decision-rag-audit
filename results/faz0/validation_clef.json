@@ -1,0 +1,40 @@
+{
+  "a1_rerank": {
+    "jev_versions": [
+      "typesafe/jev-1.14-20261014"
+    ],
+    "jev_label_agreement": "20/20",
+    "jev_mean_abs_prob_diff": 0.02000000000000001,
+    "clef_valid": "20/20",
+    "clef_bad_prob_rows": [],
+    "clef_providers": [
+      "Cloudflare"
+    ],
+    "clef_cost_usd": 0.0027084,
+    "clef_jev_label_agreement": "17/20",
+    "clef_order_test": {
+      "n": 20,
+      "mean_abs_diff_expected_level": 0.05613000000000001,
+      "spearman": 0.9879699248120299
+    },
+    "jev_order_test": {
+      "n": 20,
+      "mean_abs_diff_expected_level": 0.01700000000000002,
+      "spearman": 0.9894736842105262
+    }
+  },
+  "a2_filter": {
+    "jev_versions": [
+      "typesafe/jev-1.14-20261014"
+    ],
+    "jev_label_agreement": "20/20",
+    "jev_mean_abs_prob_diff": 0.009500000000000005,
+    "clef_valid": "20/20",
+    "clef_bad_prob_rows": [],
+    "clef_providers": [
+      "Cloudflare"
+    ],
+    "clef_cost_usd": 0.00185376,
+    "clef_jev_label_agreement": "16/20"
+  }
+}

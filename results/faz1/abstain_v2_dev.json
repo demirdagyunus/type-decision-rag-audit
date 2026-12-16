@@ -1,0 +1,2435 @@
+{
+  "rule": {
+    "written": "2026-11-27",
+    "dev_answerable": 200,
+    "dev_unanswerable": 75,
+    "seed": 42,
+    "grid": {
+      "start": 0.0,
+      "stop": 1.0,
+      "step": 0.01
+    },
+    "max_false_abstention": 0.05,
+    "objective": "max true_abstention",
+    "tie_break": "lowest threshold",
+    "invalid_probability": "does not abstain",
+    "settings": {
+      "hotpotqa": [
+        "original",
+        "hotpotqa"
+      ],
+      "2wiki": [
+        "2wiki"
+      ]
+    }
+  },
+  "rule_sha256_16": "b6ccbf0015ff80fc",
+  "settings": {
+    "original": {
+      "dataset": "hotpotqa",
+      "run_id": "cx_abstaindev-original-dev-20261127-214739",
+      "dev_answerable": 200,
+      "dev_removed": 75,
+      "invalid": 0,
+      "old_threshold": 0.4,
+      "old_point": {
+        "threshold": 0.4,
+        "false_abstention": 0.245,
+        "true_abstention": 0.9466666666666667
+      },
+      "chosen": {
+        "threshold": 0.07,
+        "false_abstention": 0.04,
+        "true_abstention": 0.6
+      },
+      "sweep": [
+        {
+          "threshold": 0.0,
+          "false_abstention": 0.0,
+          "true_abstention": 0.0
+        },
+        {
+          "threshold": 0.01,
+          "false_abstention": 0.0,
+          "true_abstention": 0.0
+        },
+        {
+          "threshold": 0.02,
+          "false_abstention": 0.0,
+          "true_abstention": 0.013333333333333334
+        },
+        {
+          "threshold": 0.03,
+          "false_abstention": 0.02,
+          "true_abstention": 0.32
+        },
+        {
+          "threshold": 0.04,
+          "false_abstention": 0.02,
+          "true_abstention": 0.49333333333333335
+        },
+        {
+          "threshold": 0.05,
+          "false_abstention": 0.025,
+          "true_abstention": 0.56
+        },
+        {
+          "threshold": 0.06,
+          "false_abstention": 0.03,
+          "true_abstention": 0.5733333333333334
+        },
+        {
+          "threshold": 0.07,
+          "false_abstention": 0.04,
+          "true_abstention": 0.6
+        },
+        {
+          "threshold": 0.08,
+          "false_abstention": 0.06,
+          "true_abstention": 0.6266666666666667
+        },
+        {
+          "threshold": 0.09,
+          "false_abstention": 0.07,
+          "true_abstention": 0.68
+        },
+        {
+          "threshold": 0.1,
+          "false_abstention": 0.09,
+          "true_abstention": 0.7066666666666667
+        },
+        {
+          "threshold": 0.11,
+          "false_abstention": 0.105,
+          "true_abstention": 0.72
+        },
+        {
+          "threshold": 0.12,
+          "false_abstention": 0.12,
+          "true_abstention": 0.7333333333333333
+        },
+        {
+          "threshold": 0.13,
+          "false_abstention": 0.12,
+          "true_abstention": 0.76
+        },
+        {
+          "threshold": 0.14,
+          "false_abstention": 0.125,
+          "true_abstention": 0.7733333333333333
+        },
+        {
+          "threshold": 0.15,
+          "false_abstention": 0.135,
+          "true_abstention": 0.7866666666666666
+        },
+        {
+          "threshold": 0.16,
+          "false_abstention": 0.14,
+          "true_abstention": 0.8133333333333334
+        },
+        {
+          "threshold": 0.17,
+          "false_abstention": 0.16,
+          "true_abstention": 0.8266666666666667
+        },
+        {
+          "threshold": 0.18,
+          "false_abstention": 0.165,
+          "true_abstention": 0.8666666666666667
+        },
+        {
+          "threshold": 0.19,
+          "false_abstention": 0.17,
+          "true_abstention": 0.88
+        },
+        {
+          "threshold": 0.2,
+          "false_abstention": 0.175,
+          "true_abstention": 0.88
+        },
+        {
+          "threshold": 0.21,
+          "false_abstention": 0.18,
+          "true_abstention": 0.8933333333333333
+        },
+        {
+          "threshold": 0.22,
+          "false_abstention": 0.185,
+          "true_abstention": 0.8933333333333333
+        },
+        {
+          "threshold": 0.23,
+          "false_abstention": 0.19,
+          "true_abstention": 0.8933333333333333
+        },
+        {
+          "threshold": 0.24,
+          "false_abstention": 0.205,
+          "true_abstention": 0.9066666666666666
+        },
+        {
+          "threshold": 0.25,
+          "false_abstention": 0.205,
+          "true_abstention": 0.9333333333333333
+        },
+        {
+          "threshold": 0.26,
+          "false_abstention": 0.215,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.27,
+          "false_abstention": 0.215,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.28,
+          "false_abstention": 0.215,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.29,
+          "false_abstention": 0.215,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.3,
+          "false_abstention": 0.22,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.31,
+          "false_abstention": 0.22,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.32,
+          "false_abstention": 0.22,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.33,
+          "false_abstention": 0.23,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.34,
+          "false_abstention": 0.23,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.35,
+          "false_abstention": 0.23,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.36,
+          "false_abstention": 0.23,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.37,
+          "false_abstention": 0.235,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.38,
+          "false_abstention": 0.24,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.39,
+          "false_abstention": 0.245,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.4,
+          "false_abstention": 0.245,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.41,
+          "false_abstention": 0.255,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.42,
+          "false_abstention": 0.255,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.43,
+          "false_abstention": 0.255,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.44,
+          "false_abstention": 0.255,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.45,
+          "false_abstention": 0.255,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.46,
+          "false_abstention": 0.265,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.47,
+          "false_abstention": 0.265,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.48,
+          "false_abstention": 0.275,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.49,
+          "false_abstention": 0.275,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.5,
+          "false_abstention": 0.275,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.51,
+          "false_abstention": 0.29,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.52,
+          "false_abstention": 0.29,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.53,
+          "false_abstention": 0.29,
+          "true_abstention": 0.9733333333333334
+        },
+        {
+          "threshold": 0.54,
+          "false_abstention": 0.295,
+          "true_abstention": 0.9733333333333334
+        },
+        {
+          "threshold": 0.55,
+          "false_abstention": 0.3,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.56,
+          "false_abstention": 0.305,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.57,
+          "false_abstention": 0.305,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.58,
+          "false_abstention": 0.32,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.59,
+          "false_abstention": 0.32,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.6,
+          "false_abstention": 0.32,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.61,
+          "false_abstention": 0.325,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.62,
+          "false_abstention": 0.33,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.63,
+          "false_abstention": 0.33,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.64,
+          "false_abstention": 0.335,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.65,
+          "false_abstention": 0.335,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.66,
+          "false_abstention": 0.34,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.67,
+          "false_abstention": 0.34,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.68,
+          "false_abstention": 0.345,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.69,
+          "false_abstention": 0.355,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.7,
+          "false_abstention": 0.36,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.71,
+          "false_abstention": 0.365,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.72,
+          "false_abstention": 0.37,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.73,
+          "false_abstention": 0.37,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.74,
+          "false_abstention": 0.38,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.75,
+          "false_abstention": 0.385,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.76,
+          "false_abstention": 0.39,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.77,
+          "false_abstention": 0.395,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.78,
+          "false_abstention": 0.405,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.79,
+          "false_abstention": 0.41,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.8,
+          "false_abstention": 0.415,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.81,
+          "false_abstention": 0.415,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.82,
+          "false_abstention": 0.415,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.83,
+          "false_abstention": 0.425,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.84,
+          "false_abstention": 0.425,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.85,
+          "false_abstention": 0.425,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.86,
+          "false_abstention": 0.435,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.87,
+          "false_abstention": 0.435,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.88,
+          "false_abstention": 0.45,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.89,
+          "false_abstention": 0.45,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.9,
+          "false_abstention": 0.455,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.91,
+          "false_abstention": 0.48,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.92,
+          "false_abstention": 0.5,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.93,
+          "false_abstention": 0.545,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.94,
+          "false_abstention": 0.575,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.95,
+          "false_abstention": 0.605,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.96,
+          "false_abstention": 0.67,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.97,
+          "false_abstention": 0.74,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.98,
+          "false_abstention": 0.905,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.99,
+          "false_abstention": 0.995,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 1.0,
+          "false_abstention": 1.0,
+          "true_abstention": 1.0
+        }
+      ],
+      "probabilities": {
+        "5a713ea95542994082a3e6e4": 0.94,
+        "5a7294b65542991f9a20c509": 0.61,
+        "5a7309a15542992359bc320c": 0.97,
+        "5a7331de5542994cef4bc4a8": 0.95,
+        "5a7348555542994cef4bc503": 0.89,
+        "5a7380b955429908901be2d4": 0.96,
+        "5a74ce9655429974ef308c6c": 0.16,
+        "5a750ccc5542993748c897a8": 0.98,
+        "5a7557d75542992d0ec05f68": 0.92,
+        "5a75f79555429976ec32bcca": 0.73,
+        "5a7625e8554299109176e66a": 0.98,
+        "5a76a2b55542993569682c6c": 0.97,
+        "5a7716ee55429937353601cc": 0.97,
+        "5a771e3255429966f1a36c78": 0.97,
+        "5a7732dc55429972597f149b": 0.96,
+        "5a7735f55542994aec3b7226": 0.6,
+        "5a773d8955429966f1a36cc4": 0.09,
+        "5a7760165542993569682d74": 0.97,
+        "5a77aa095542995d83181260": 0.94,
+        "5a78a7025542990784727710": 0.07,
+        "5a78e3b955429974737f78f1": 0.98,
+        "5a793f505542994bb9456fd1": 0.87,
+        "5a794f8155429970f5fffe95": 0.99,
+        "5a79be0e5542994f819ef084": 0.95,
+        "5a7a2ec35542990783324eae": 0.98,
+        "5a7a33a35542994f819ef14c": 0.9,
+        "5a7b177b55429927d897bf35": 0.96,
+        "5a7b1c0a55429931da12c9c9": 0.97,
+        "5a7b5aff55429931da12ca6d": 0.16,
+        "5a7b7ff75542995eb53be93d": 0.98,
+        "5a7b88165542997c3ec971fe": 0.29,
+        "5a7bc0755542995eb53be9a5": 0.93,
+        "5a7bc42e554299294a54aabe": 0.73,
+        "5a7c9f325542990527d554e6": 0.11,
+        "5a7cefcf55429909bec768af": 0.96,
+        "5a7d2b2b5542995ed0d1661b": 0.96,
+        "5a7dafe15542991319bc93f3": 0.94,
+        "5a7dbf4e5542990b8f503a68": 0.92,
+        "5a7f00b455429930675135f1": 0.82,
+        "5a7f7b365542992097ad2f80": 0.93,
+        "5a7f87755542994857a76769": 0.54,
+        "5a802ff25542992bc0c4a6d2": 0.97,
+        "5a8078e95542992bc0c4a72c": 0.95,
+        "5a808afb5542992bc0c4a76b": 0.63,
+        "5a80b35c5542992bc0c4a7b8": 0.97,
+        "5a82ffe755429940e5e1a949": 0.4,
+        "5a832f9d5542993344745fe4": 0.92,
+        "5a8333115542993344745feb": 0.85,
+        "5a8398405542993344746050": 0.57,
+        "5a83ef745542996488c2e4f8": 0.97,
+        "5a849cc95542997175ce1efa": 0.5,
+        "5a84fd085542994c784ddaba": 0.47,
+        "5a85c41a5542994c784ddb7a": 0.87,
+        "5a867089554299211dda2b30": 0.9,
+        "5a8671e95542994775f60763": 0.14,
+        "5a871a5e5542996432c5721e": 0.57,
+        "5a8799c55542996e4f308877": 0.95,
+        "5a8834f05542994846c1ce26": 0.22,
+        "5a886b7555429938390d3f4d": 0.15,
+        "5a888fe6554299206df2b2f7": 0.98,
+        "5a88a8f4554299206df2b320": 0.16,
+        "5a89a92a55429946c8d6e98c": 0.55,
+        "5a89ddf25542992e4fca83ff": 0.97,
+        "5a89e85c5542992e4fca846f": 0.98,
+        "5a89e92c5542993b751ca9af": 0.95,
+        "5a8a03245542992e4fca84d5": 0.79,
+        "5a8b027e55429950cd6afc45": 0.74,
+        "5a8b128455429971feec463b": 0.5,
+        "5a8b97485542995d1e6f140f": 0.11,
+        "5a8c6d4e5542996e8ac88aa6": 0.45,
+        "5a8c78a8554299585d9e36bc": 0.95,
+        "5a8c9164554299653c1aa0c1": 0.97,
+        "5a8cc08455429941ae14deea": 0.92,
+        "5a8d7e1055429941ae14dfd8": 0.7,
+        "5a8dd47c5542995a26add3fa": 0.97,
+        "5a8e341c5542995085b373d6": 0.09,
+        "5a8e494e5542995a26add4c8": 0.98,
+        "5a8e612b5542995085b3741b": 0.92,
+        "5a8e942b5542995085b3745c": 0.18,
+        "5a8ec3205542995a26add506": 0.1,
+        "5a8ec6fd55429917b4a5bdc1": 0.97,
+        "5a8ee3a755429917b4a5be02": 0.98,
+        "5a8efb5a55429918e830d172": 0.53,
+        "5a8f157e554299458435d54d": 0.96,
+        "5a8f1cfa554299458435d581": 0.98,
+        "5a8f64605542992414482aaa": 0.97,
+        "5a90206155429933b8a20481": 0.76,
+        "5a903b7f55429933b8a204af": 0.38,
+        "5a9064c755429916514e74a6": 0.75,
+        "5a90970d5542995651fb51a5": 0.13,
+        "5a909a0355429916514e7505": 0.98,
+        "5ab1e3bb554299340b52541a": 0.95,
+        "5ab1e97f554299340b525427": 0.91,
+        "5ab2082f554299722f9b4c9f": 0.93,
+        "5ab3460055429976abd1bc80": 0.9,
+        "5ab34a76554299233954ff3f": 0.69,
+        "5ab3f24c5542992ade7c6eef": 0.02,
+        "5ab414295542996a3a969f1d": 0.92,
+        "5ab43179554299233955004d": 0.95,
+        "5ab431d855429942dd415ed2": 0.95,
+        "5ab4341c55429942dd415ede": 0.37,
+        "5ab4482b55429942dd415f09": 0.71,
+        "5ab52bd1554299637185c4ee": 0.07,
+        "5ab67cf455429954757d3302": 0.98,
+        "5ab6b59f5542995eadef0065": 0.96,
+        "5ab70c41554299110f219a9d": 0.98,
+        "5ab7c87d55429928e1fe38de": 0.04,
+        "5ab7d12f55429928e1fe391f": 0.98,
+        "5ab80bbf5542991d32223818": 0.9,
+        "5ab80faf55429916710eafd9": 0.91,
+        "5ab8179f5542990e739ec817": 0.93,
+        "5ab84c6955429916710eb021": 0.82,
+        "5ab84f2c55429934fafe6d54": 0.96,
+        "5ab8633c55429919ba4e22d6": 0.08,
+        "5ab900045542991b5579f0c0": 0.95,
+        "5abaca935542996606241610": 0.97,
+        "5abb8e2d554299642a094aa4": 0.65,
+        "5abc0ac455429959677d6a01": 0.08,
+        "5abc3a65554299700f9d782d": 0.1,
+        "5abcf46255429959677d6b6b": 0.98,
+        "5abcf5ec55429959677d6b76": 0.25,
+        "5abcf9d155429959677d6b90": 0.23,
+        "5abd0097554299700f9d7956": 0.07,
+        "5abd578a5542993062266c5d": 0.32,
+        "5abe03635542991f661060a5": 0.96,
+        "5abeb7eb5542993fe9a41d1f": 0.1,
+        "5abed2b45542990832d3a0d0": 0.97,
+        "5abed7d75542990832d3a0f7": 0.85,
+        "5abf12f25542997719eab667": 0.97,
+        "5abf1a6b5542997ec76fd3c1": 0.77,
+        "5abfa18f5542990832d3a176": 0.97,
+        "5ac00cde554299012d1db58a": 0.06,
+        "5ac038db554299294b218f57": 0.94,
+        "5ac05fb55542997d64295a0b": 0.23,
+        "5ac0d5cf554299294b219026": 0.47,
+        "5ac156d05542994ab5c67ce9": 0.91,
+        "5ac176555542994d76dcce47": 0.09,
+        "5ac1a9cc5542994ab5c67dc0": 0.97,
+        "5ac2509755429951e9e68543": 0.11,
+        "5ac2570a5542992f1f2b3861": 0.97,
+        "5ac2616b5542996366519997": 0.23,
+        "5ac275e755429921a00aaf81": 0.97,
+        "5ac373195542995ef918c199": 0.9,
+        "5ac3959855429939154137f0": 0.98,
+        "5ac3ae475542995ef918c1e5": 0.19,
+        "5ac4241e5542997ea680ca10": 0.25,
+        "5ac43ddf5542995c82c4ad08": 0.93,
+        "5ac5382c5542996feb3fea43": 0.98,
+        "5ac5632e5542993e66e823d9": 0.68,
+        "5adc393f5542996e685252e7": 0.95,
+        "5adc7b855542994650320d1e": 0.97,
+        "5adc8b5a5542994d58a2f648": 0.97,
+        "5adcc21f5542990d50227d05": 0.78,
+        "5adcc7395542990d50227d13": 0.96,
+        "5adcdf455542994ed6169c11": 0.45,
+        "5adcfc135542990d50227d87": 0.96,
+        "5add11935542994734353827": 0.97,
+        "5add1eed5542992ae4cec485": 0.07,
+        "5add564a5542990dbb2f7e38": 0.97,
+        "5add6cf45542992ae4cec55f": 0.2,
+        "5add84a15542997545bbbd5e": 0.87,
+        "5adddf5d5542997dc7907078": 0.02,
+        "5addf05a5542997dc79070cd": 0.06,
+        "5ade17d255429939a52fe80e": 0.97,
+        "5ade26db5542997c77aded77": 0.68,
+        "5ade8b2655429975fa854eff": 0.97,
+        "5adeda67554299728e26c7db": 0.97,
+        "5adf043b5542993a75d263d4": 0.95,
+        "5adf39d45542992d7e9f92e5": 0.92,
+        "5adf4ba65542992d7e9f931c": 0.21,
+        "5adf58f15542993a75d264d2": 0.67,
+        "5adf5cd25542992d7e9f9320": 0.5,
+        "5adf72095542992d7e9f935d": 0.57,
+        "5adfb698554299603e418385": 0.93,
+        "5adfee9c55429906c02daa8a": 0.95,
+        "5ae0120155429925eb1afbfb": 0.96,
+        "5ae08a0455429924de1b70fc": 0.96,
+        "5ae09b7055429906c02daae4": 0.32,
+        "5ae0b0ab55429945ae959423": 0.96,
+        "5ae16ea85542990adbacf790": 0.92,
+        "5ae1d1995542997283cd226c": 0.77,
+        "5ae22a08554299234fd0440b": 0.97,
+        "5ae26197554299495565da51": 0.97,
+        "5ae30a4655429928c42395bb": 0.91,
+        "5ae33cf55542992f92d82268": 0.97,
+        "5ae34a225542992e3233c370": 0.05,
+        "5ae39fb85542990afbd1e197": 0.98,
+        "5ae47cab5542996836b02cb9": 0.16,
+        "5ae4ec1e5542990ba0bbb19b": 0.14,
+        "5ae5b81d5542990ba0bbb2c2": 0.17,
+        "5ae5be475542990ba0bbb2c6": 0.94,
+        "5ae61351554299546bf83066": 0.92,
+        "5ae634355542995703ce8b41": 0.09,
+        "5ae707a25542991bbc9761a7": 0.97,
+        "5ae72b745542991e8301cb7f": 0.36,
+        "5ae72ca35542991e8301cb92": 0.94,
+        "5ae76c625542997ec272763e": 0.02,
+        "5ae7b271554299540e5a564d": 0.02,
+        "5ae7ff745542994a481bbe6e": 0.4,
+        "5ae8242455429952e35eaa54": 0.97,
+        "5a713ea95542994082a3e6e4#no-gold": 0.02,
+        "5a7294b65542991f9a20c509#no-gold": 0.02,
+        "5a7309a15542992359bc320c#no-gold": 0.03,
+        "5a7331de5542994cef4bc4a8#no-gold": 0.09,
+        "5a7348555542994cef4bc503#no-gold": 0.24,
+        "5a7380b955429908901be2d4#no-gold": 0.54,
+        "5a74ce9655429974ef308c6c#no-gold": 0.02,
+        "5a750ccc5542993748c897a8#no-gold": 0.02,
+        "5a7557d75542992d0ec05f68#no-gold": 0.15,
+        "5a75f79555429976ec32bcca#no-gold": 0.17,
+        "5a7625e8554299109176e66a#no-gold": 0.06,
+        "5a76a2b55542993569682c6c#no-gold": 0.02,
+        "5a7716ee55429937353601cc#no-gold": 0.03,
+        "5a771e3255429966f1a36c78#no-gold": 0.02,
+        "5a7732dc55429972597f149b#no-gold": 0.03,
+        "5a7735f55542994aec3b7226#no-gold": 0.52,
+        "5a773d8955429966f1a36cc4#no-gold": 0.17,
+        "5a7760165542993569682d74#no-gold": 0.04,
+        "5a77aa095542995d83181260#no-gold": 0.03,
+        "5a78a7025542990784727710#no-gold": 0.01,
+        "5a78e3b955429974737f78f1#no-gold": 0.02,
+        "5a793f505542994bb9456fd1#no-gold": 0.02,
+        "5a794f8155429970f5fffe95#no-gold": 0.02,
+        "5a79be0e5542994f819ef084#no-gold": 0.04,
+        "5a7a2ec35542990783324eae#no-gold": 0.02,
+        "5a7a33a35542994f819ef14c#no-gold": 0.03,
+        "5a7b177b55429927d897bf35#no-gold": 0.03,
+        "5a7b1c0a55429931da12c9c9#no-gold": 0.12,
+        "5a7b5aff55429931da12ca6d#no-gold": 0.02,
+        "5a7b7ff75542995eb53be93d#no-gold": 0.03,
+        "5a7b88165542997c3ec971fe#no-gold": 0.02,
+        "5a7bc0755542995eb53be9a5#no-gold": 0.52,
+        "5a7bc42e554299294a54aabe#no-gold": 0.02,
+        "5a7c9f325542990527d554e6#no-gold": 0.05,
+        "5a7cefcf55429909bec768af#no-gold": 0.08,
+        "5a7d2b2b5542995ed0d1661b#no-gold": 0.03,
+        "5a7dafe15542991319bc93f3#no-gold": 0.23,
+        "5a7dbf4e5542990b8f503a68#no-gold": 0.03,
+        "5a7f00b455429930675135f1#no-gold": 0.25,
+        "5a7f7b365542992097ad2f80#no-gold": 0.02,
+        "5a7f87755542994857a76769#no-gold": 0.02,
+        "5a802ff25542992bc0c4a6d2#no-gold": 0.02,
+        "5a8078e95542992bc0c4a72c#no-gold": 0.18,
+        "5a808afb5542992bc0c4a76b#no-gold": 0.02,
+        "5a80b35c5542992bc0c4a7b8#no-gold": 0.02,
+        "5a82ffe755429940e5e1a949#no-gold": 0.02,
+        "5a832f9d5542993344745fe4#no-gold": 0.08,
+        "5a8333115542993344745feb#no-gold": 0.14,
+        "5a8398405542993344746050#no-gold": 0.02,
+        "5a83ef745542996488c2e4f8#no-gold": 0.03,
+        "5a849cc95542997175ce1efa#no-gold": 0.02,
+        "5a84fd085542994c784ddaba#no-gold": 0.08,
+        "5a85c41a5542994c784ddb7a#no-gold": 0.08,
+        "5a867089554299211dda2b30#no-gold": 0.1,
+        "5a8671e95542994775f60763#no-gold": 0.09,
+        "5a871a5e5542996432c5721e#no-gold": 0.03,
+        "5a8799c55542996e4f308877#no-gold": 0.04,
+        "5a8834f05542994846c1ce26#no-gold": 0.07,
+        "5a886b7555429938390d3f4d#no-gold": 0.02,
+        "5a888fe6554299206df2b2f7#no-gold": 0.24,
+        "5a88a8f4554299206df2b320#no-gold": 0.04,
+        "5a89a92a55429946c8d6e98c#no-gold": 0.07,
+        "5a89ddf25542992e4fca83ff#no-gold": 0.06,
+        "5a89e85c5542992e4fca846f#no-gold": 0.02,
+        "5a89e92c5542993b751ca9af#no-gold": 0.04,
+        "5a8a03245542992e4fca84d5#no-gold": 0.75,
+        "5a8b027e55429950cd6afc45#no-gold": 0.03,
+        "5a8b128455429971feec463b#no-gold": 0.17,
+        "5a8b97485542995d1e6f140f#no-gold": 0.11,
+        "5a8c6d4e5542996e8ac88aa6#no-gold": 0.13,
+        "5a8c78a8554299585d9e36bc#no-gold": 0.2,
+        "5a8c9164554299653c1aa0c1#no-gold": 0.15,
+        "5a8cc08455429941ae14deea#no-gold": 0.03,
+        "5a8d7e1055429941ae14dfd8#no-gold": 0.16,
+        "5a8dd47c5542995a26add3fa#no-gold": 0.12
+      }
+    },
+    "hotpotqa": {
+      "dataset": "hotpotqa",
+      "run_id": "cx_abstaindev-hotpotqa-dev-20261127-214955",
+      "dev_answerable": 200,
+      "dev_removed": 75,
+      "invalid": 0,
+      "old_threshold": 0.65,
+      "old_point": {
+        "threshold": 0.65,
+        "false_abstention": 0.15,
+        "true_abstention": 0.9866666666666667
+      },
+      "chosen": {
+        "threshold": 0.25,
+        "false_abstention": 0.045,
+        "true_abstention": 0.92
+      },
+      "sweep": [
+        {
+          "threshold": 0.0,
+          "false_abstention": 0.0,
+          "true_abstention": 0.0
+        },
+        {
+          "threshold": 0.01,
+          "false_abstention": 0.0,
+          "true_abstention": 0.0
+        },
+        {
+          "threshold": 0.02,
+          "false_abstention": 0.0,
+          "true_abstention": 0.0
+        },
+        {
+          "threshold": 0.03,
+          "false_abstention": 0.0,
+          "true_abstention": 0.22666666666666666
+        },
+        {
+          "threshold": 0.04,
+          "false_abstention": 0.0,
+          "true_abstention": 0.32
+        },
+        {
+          "threshold": 0.05,
+          "false_abstention": 0.0,
+          "true_abstention": 0.4
+        },
+        {
+          "threshold": 0.06,
+          "false_abstention": 0.005,
+          "true_abstention": 0.5066666666666667
+        },
+        {
+          "threshold": 0.07,
+          "false_abstention": 0.005,
+          "true_abstention": 0.5466666666666666
+        },
+        {
+          "threshold": 0.08,
+          "false_abstention": 0.005,
+          "true_abstention": 0.5866666666666667
+        },
+        {
+          "threshold": 0.09,
+          "false_abstention": 0.005,
+          "true_abstention": 0.6133333333333333
+        },
+        {
+          "threshold": 0.1,
+          "false_abstention": 0.005,
+          "true_abstention": 0.68
+        },
+        {
+          "threshold": 0.11,
+          "false_abstention": 0.005,
+          "true_abstention": 0.7066666666666667
+        },
+        {
+          "threshold": 0.12,
+          "false_abstention": 0.005,
+          "true_abstention": 0.7066666666666667
+        },
+        {
+          "threshold": 0.13,
+          "false_abstention": 0.005,
+          "true_abstention": 0.7466666666666667
+        },
+        {
+          "threshold": 0.14,
+          "false_abstention": 0.005,
+          "true_abstention": 0.7466666666666667
+        },
+        {
+          "threshold": 0.15,
+          "false_abstention": 0.01,
+          "true_abstention": 0.76
+        },
+        {
+          "threshold": 0.16,
+          "false_abstention": 0.01,
+          "true_abstention": 0.7866666666666666
+        },
+        {
+          "threshold": 0.17,
+          "false_abstention": 0.015,
+          "true_abstention": 0.84
+        },
+        {
+          "threshold": 0.18,
+          "false_abstention": 0.015,
+          "true_abstention": 0.84
+        },
+        {
+          "threshold": 0.19,
+          "false_abstention": 0.015,
+          "true_abstention": 0.8533333333333334
+        },
+        {
+          "threshold": 0.2,
+          "false_abstention": 0.015,
+          "true_abstention": 0.8666666666666667
+        },
+        {
+          "threshold": 0.21,
+          "false_abstention": 0.025,
+          "true_abstention": 0.88
+        },
+        {
+          "threshold": 0.22,
+          "false_abstention": 0.03,
+          "true_abstention": 0.88
+        },
+        {
+          "threshold": 0.23,
+          "false_abstention": 0.04,
+          "true_abstention": 0.8933333333333333
+        },
+        {
+          "threshold": 0.24,
+          "false_abstention": 0.045,
+          "true_abstention": 0.9066666666666666
+        },
+        {
+          "threshold": 0.25,
+          "false_abstention": 0.045,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.26,
+          "false_abstention": 0.045,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.27,
+          "false_abstention": 0.055,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.28,
+          "false_abstention": 0.055,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.29,
+          "false_abstention": 0.06,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.3,
+          "false_abstention": 0.065,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.31,
+          "false_abstention": 0.065,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.32,
+          "false_abstention": 0.065,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.33,
+          "false_abstention": 0.065,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.34,
+          "false_abstention": 0.065,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.35,
+          "false_abstention": 0.065,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.36,
+          "false_abstention": 0.07,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.37,
+          "false_abstention": 0.07,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.38,
+          "false_abstention": 0.07,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.39,
+          "false_abstention": 0.075,
+          "true_abstention": 0.9333333333333333
+        },
+        {
+          "threshold": 0.4,
+          "false_abstention": 0.075,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.41,
+          "false_abstention": 0.08,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.42,
+          "false_abstention": 0.08,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.43,
+          "false_abstention": 0.09,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.44,
+          "false_abstention": 0.09,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.45,
+          "false_abstention": 0.09,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.46,
+          "false_abstention": 0.095,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.47,
+          "false_abstention": 0.095,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.48,
+          "false_abstention": 0.105,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.49,
+          "false_abstention": 0.11,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.5,
+          "false_abstention": 0.11,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.51,
+          "false_abstention": 0.11,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.52,
+          "false_abstention": 0.115,
+          "true_abstention": 0.96
+        },
+        {
+          "threshold": 0.53,
+          "false_abstention": 0.115,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.54,
+          "false_abstention": 0.115,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.55,
+          "false_abstention": 0.12,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.56,
+          "false_abstention": 0.125,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.57,
+          "false_abstention": 0.125,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.58,
+          "false_abstention": 0.13,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.59,
+          "false_abstention": 0.13,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.6,
+          "false_abstention": 0.135,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.61,
+          "false_abstention": 0.135,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.62,
+          "false_abstention": 0.145,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.63,
+          "false_abstention": 0.15,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.64,
+          "false_abstention": 0.15,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.65,
+          "false_abstention": 0.15,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.66,
+          "false_abstention": 0.155,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.67,
+          "false_abstention": 0.155,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.68,
+          "false_abstention": 0.155,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.69,
+          "false_abstention": 0.16,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.7,
+          "false_abstention": 0.165,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.71,
+          "false_abstention": 0.17,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.72,
+          "false_abstention": 0.175,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.73,
+          "false_abstention": 0.18,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.74,
+          "false_abstention": 0.19,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.75,
+          "false_abstention": 0.19,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.76,
+          "false_abstention": 0.2,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.77,
+          "false_abstention": 0.2,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.78,
+          "false_abstention": 0.205,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.79,
+          "false_abstention": 0.205,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.8,
+          "false_abstention": 0.225,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.81,
+          "false_abstention": 0.225,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.82,
+          "false_abstention": 0.225,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.83,
+          "false_abstention": 0.235,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.84,
+          "false_abstention": 0.245,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.85,
+          "false_abstention": 0.25,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.86,
+          "false_abstention": 0.265,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.87,
+          "false_abstention": 0.27,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.88,
+          "false_abstention": 0.28,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.89,
+          "false_abstention": 0.29,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.9,
+          "false_abstention": 0.295,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.91,
+          "false_abstention": 0.315,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.92,
+          "false_abstention": 0.36,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.93,
+          "false_abstention": 0.4,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.94,
+          "false_abstention": 0.445,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.95,
+          "false_abstention": 0.505,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.96,
+          "false_abstention": 0.615,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.97,
+          "false_abstention": 0.67,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.98,
+          "false_abstention": 0.92,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.99,
+          "false_abstention": 0.995,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 1.0,
+          "false_abstention": 1.0,
+          "true_abstention": 1.0
+        }
+      ],
+      "probabilities": {
+        "5a713ea95542994082a3e6e4": 0.94,
+        "5a7294b65542991f9a20c509": 0.93,
+        "5a7309a15542992359bc320c": 0.97,
+        "5a7331de5542994cef4bc4a8": 0.95,
+        "5a7348555542994cef4bc503": 0.93,
+        "5a7380b955429908901be2d4": 0.95,
+        "5a74ce9655429974ef308c6c": 0.97,
+        "5a750ccc5542993748c897a8": 0.98,
+        "5a7557d75542992d0ec05f68": 0.95,
+        "5a75f79555429976ec32bcca": 0.73,
+        "5a7625e8554299109176e66a": 0.98,
+        "5a76a2b55542993569682c6c": 0.97,
+        "5a7716ee55429937353601cc": 0.98,
+        "5a771e3255429966f1a36c78": 0.97,
+        "5a7732dc55429972597f149b": 0.97,
+        "5a7735f55542994aec3b7226": 0.98,
+        "5a773d8955429966f1a36cc4": 0.96,
+        "5a7760165542993569682d74": 0.97,
+        "5a77aa095542995d83181260": 0.93,
+        "5a78a7025542990784727710": 0.94,
+        "5a78e3b955429974737f78f1": 0.98,
+        "5a793f505542994bb9456fd1": 0.87,
+        "5a794f8155429970f5fffe95": 0.97,
+        "5a79be0e5542994f819ef084": 0.97,
+        "5a7a2ec35542990783324eae": 0.97,
+        "5a7a33a35542994f819ef14c": 0.9,
+        "5a7b177b55429927d897bf35": 0.91,
+        "5a7b1c0a55429931da12c9c9": 0.97,
+        "5a7b5aff55429931da12ca6d": 0.93,
+        "5a7b7ff75542995eb53be93d": 0.97,
+        "5a7b88165542997c3ec971fe": 0.96,
+        "5a7bc0755542995eb53be9a5": 0.91,
+        "5a7bc42e554299294a54aabe": 0.86,
+        "5a7c9f325542990527d554e6": 0.97,
+        "5a7cefcf55429909bec768af": 0.95,
+        "5a7d2b2b5542995ed0d1661b": 0.96,
+        "5a7dafe15542991319bc93f3": 0.95,
+        "5a7dbf4e5542990b8f503a68": 0.94,
+        "5a7f00b455429930675135f1": 0.79,
+        "5a7f7b365542992097ad2f80": 0.95,
+        "5a7f87755542994857a76769": 0.97,
+        "5a802ff25542992bc0c4a6d2": 0.97,
+        "5a8078e95542992bc0c4a72c": 0.9,
+        "5a808afb5542992bc0c4a76b": 0.68,
+        "5a80b35c5542992bc0c4a7b8": 0.97,
+        "5a82ffe755429940e5e1a949": 0.97,
+        "5a832f9d5542993344745fe4": 0.92,
+        "5a8333115542993344745feb": 0.85,
+        "5a8398405542993344746050": 0.88,
+        "5a83ef745542996488c2e4f8": 0.97,
+        "5a849cc95542997175ce1efa": 0.92,
+        "5a84fd085542994c784ddaba": 0.4,
+        "5a85c41a5542994c784ddb7a": 0.84,
+        "5a867089554299211dda2b30": 0.79,
+        "5a8671e95542994775f60763": 0.97,
+        "5a871a5e5542996432c5721e": 0.57,
+        "5a8799c55542996e4f308877": 0.95,
+        "5a8834f05542994846c1ce26": 0.97,
+        "5a886b7555429938390d3f4d": 0.29,
+        "5a888fe6554299206df2b2f7": 0.97,
+        "5a88a8f4554299206df2b320": 0.28,
+        "5a89a92a55429946c8d6e98c": 0.82,
+        "5a89ddf25542992e4fca83ff": 0.97,
+        "5a89e85c5542992e4fca846f": 0.97,
+        "5a89e92c5542993b751ca9af": 0.95,
+        "5a8a03245542992e4fca84d5": 0.82,
+        "5a8b027e55429950cd6afc45": 0.96,
+        "5a8b128455429971feec463b": 0.55,
+        "5a8b97485542995d1e6f140f": 0.2,
+        "5a8c6d4e5542996e8ac88aa6": 0.54,
+        "5a8c78a8554299585d9e36bc": 0.95,
+        "5a8c9164554299653c1aa0c1": 0.97,
+        "5a8cc08455429941ae14deea": 0.97,
+        "5a8d7e1055429941ae14dfd8": 0.9,
+        "5a8dd47c5542995a26add3fa": 0.97,
+        "5a8e341c5542995085b373d6": 0.26,
+        "5a8e494e5542995a26add4c8": 0.98,
+        "5a8e612b5542995085b3741b": 0.92,
+        "5a8e942b5542995085b3745c": 0.22,
+        "5a8ec3205542995a26add506": 0.45,
+        "5a8ec6fd55429917b4a5bdc1": 0.97,
+        "5a8ee3a755429917b4a5be02": 0.98,
+        "5a8efb5a55429918e830d172": 0.61,
+        "5a8f157e554299458435d54d": 0.97,
+        "5a8f1cfa554299458435d581": 0.98,
+        "5a8f64605542992414482aaa": 0.97,
+        "5a90206155429933b8a20481": 0.75,
+        "5a903b7f55429933b8a204af": 0.38,
+        "5a9064c755429916514e74a6": 0.71,
+        "5a90970d5542995651fb51a5": 0.9,
+        "5a909a0355429916514e7505": 0.97,
+        "5ab1e3bb554299340b52541a": 0.95,
+        "5ab1e97f554299340b525427": 0.91,
+        "5ab2082f554299722f9b4c9f": 0.91,
+        "5ab3460055429976abd1bc80": 0.94,
+        "5ab34a76554299233954ff3f": 0.92,
+        "5ab3f24c5542992ade7c6eef": 0.22,
+        "5ab414295542996a3a969f1d": 0.92,
+        "5ab43179554299233955004d": 0.95,
+        "5ab431d855429942dd415ed2": 0.94,
+        "5ab4341c55429942dd415ede": 0.42,
+        "5ab4482b55429942dd415f09": 0.95,
+        "5ab52bd1554299637185c4ee": 0.7,
+        "5ab67cf455429954757d3302": 0.98,
+        "5ab6b59f5542995eadef0065": 0.95,
+        "5ab70c41554299110f219a9d": 0.99,
+        "5ab7c87d55429928e1fe38de": 0.16,
+        "5ab7d12f55429928e1fe391f": 0.98,
+        "5ab80bbf5542991d32223818": 0.91,
+        "5ab80faf55429916710eafd9": 0.94,
+        "5ab8179f5542990e739ec817": 0.95,
+        "5ab84c6955429916710eb021": 0.77,
+        "5ab84f2c55429934fafe6d54": 0.98,
+        "5ab8633c55429919ba4e22d6": 0.42,
+        "5ab900045542991b5579f0c0": 0.94,
+        "5abaca935542996606241610": 0.97,
+        "5abb8e2d554299642a094aa4": 0.75,
+        "5abc0ac455429959677d6a01": 0.92,
+        "5abc3a65554299700f9d782d": 0.48,
+        "5abcf46255429959677d6b6b": 0.97,
+        "5abcf5ec55429959677d6b76": 0.59,
+        "5abcf9d155429959677d6b90": 0.47,
+        "5abd0097554299700f9d7956": 0.65,
+        "5abd578a5542993062266c5d": 0.95,
+        "5abe03635542991f661060a5": 0.97,
+        "5abeb7eb5542993fe9a41d1f": 0.96,
+        "5abed2b45542990832d3a0d0": 0.98,
+        "5abed7d75542990832d3a0f7": 0.85,
+        "5abf12f25542997719eab667": 0.97,
+        "5abf1a6b5542997ec76fd3c1": 0.79,
+        "5abfa18f5542990832d3a176": 0.97,
+        "5ac00cde554299012d1db58a": 0.14,
+        "5ac038db554299294b218f57": 0.94,
+        "5ac05fb55542997d64295a0b": 0.87,
+        "5ac0d5cf554299294b219026": 0.83,
+        "5ac156d05542994ab5c67ce9": 0.91,
+        "5ac176555542994d76dcce47": 0.95,
+        "5ac1a9cc5542994ab5c67dc0": 0.97,
+        "5ac2509755429951e9e68543": 0.98,
+        "5ac2570a5542992f1f2b3861": 0.94,
+        "5ac2616b5542996366519997": 0.26,
+        "5ac275e755429921a00aaf81": 0.97,
+        "5ac373195542995ef918c199": 0.83,
+        "5ac3959855429939154137f0": 0.98,
+        "5ac3ae475542995ef918c1e5": 0.21,
+        "5ac4241e5542997ea680ca10": 0.95,
+        "5ac43ddf5542995c82c4ad08": 0.91,
+        "5ac5382c5542996feb3fea43": 0.97,
+        "5ac5632e5542993e66e823d9": 0.73,
+        "5adc393f5542996e685252e7": 0.92,
+        "5adc7b855542994650320d1e": 0.97,
+        "5adc8b5a5542994d58a2f648": 0.97,
+        "5adcc21f5542990d50227d05": 0.85,
+        "5adcc7395542990d50227d13": 0.95,
+        "5adcdf455542994ed6169c11": 0.61,
+        "5adcfc135542990d50227d87": 0.94,
+        "5add11935542994734353827": 0.96,
+        "5add1eed5542992ae4cec485": 0.96,
+        "5add564a5542990dbb2f7e38": 0.97,
+        "5add6cf45542992ae4cec55f": 0.72,
+        "5add84a15542997545bbbd5e": 0.91,
+        "5adddf5d5542997dc7907078": 0.2,
+        "5addf05a5542997dc79070cd": 0.96,
+        "5ade17d255429939a52fe80e": 0.97,
+        "5ade26db5542997c77aded77": 0.47,
+        "5ade8b2655429975fa854eff": 0.97,
+        "5adeda67554299728e26c7db": 0.96,
+        "5adf043b5542993a75d263d4": 0.89,
+        "5adf39d45542992d7e9f92e5": 0.94,
+        "5adf4ba65542992d7e9f931c": 0.92,
+        "5adf58f15542993a75d264d2": 0.69,
+        "5adf5cd25542992d7e9f9320": 0.62,
+        "5adf72095542992d7e9f935d": 0.51,
+        "5adfb698554299603e418385": 0.96,
+        "5adfee9c55429906c02daa8a": 0.95,
+        "5ae0120155429925eb1afbfb": 0.93,
+        "5ae08a0455429924de1b70fc": 0.97,
+        "5ae09b7055429906c02daae4": 0.94,
+        "5ae0b0ab55429945ae959423": 0.93,
+        "5ae16ea85542990adbacf790": 0.95,
+        "5ae1d1995542997283cd226c": 0.79,
+        "5ae22a08554299234fd0440b": 0.97,
+        "5ae26197554299495565da51": 0.97,
+        "5ae30a4655429928c42395bb": 0.91,
+        "5ae33cf55542992f92d82268": 0.97,
+        "5ae34a225542992e3233c370": 0.95,
+        "5ae39fb85542990afbd1e197": 0.98,
+        "5ae47cab5542996836b02cb9": 0.97,
+        "5ae4ec1e5542990ba0bbb19b": 0.23,
+        "5ae5b81d5542990ba0bbb2c2": 0.93,
+        "5ae5be475542990ba0bbb2c6": 0.97,
+        "5ae61351554299546bf83066": 0.93,
+        "5ae634355542995703ce8b41": 0.96,
+        "5ae707a25542991bbc9761a7": 0.97,
+        "5ae72b745542991e8301cb7f": 0.93,
+        "5ae72ca35542991e8301cb92": 0.95,
+        "5ae76c625542997ec272763e": 0.05,
+        "5ae7b271554299540e5a564d": 0.88,
+        "5ae7ff745542994a481bbe6e": 0.35,
+        "5ae8242455429952e35eaa54": 0.97,
+        "5a713ea95542994082a3e6e4#no-gold": 0.02,
+        "5a7294b65542991f9a20c509#no-gold": 0.03,
+        "5a7309a15542992359bc320c#no-gold": 0.05,
+        "5a7331de5542994cef4bc4a8#no-gold": 0.09,
+        "5a7348555542994cef4bc503#no-gold": 0.22,
+        "5a7380b955429908901be2d4#no-gold": 0.51,
+        "5a74ce9655429974ef308c6c#no-gold": 0.02,
+        "5a750ccc5542993748c897a8#no-gold": 0.02,
+        "5a7557d75542992d0ec05f68#no-gold": 0.16,
+        "5a75f79555429976ec32bcca#no-gold": 0.2,
+        "5a7625e8554299109176e66a#no-gold": 0.04,
+        "5a76a2b55542993569682c6c#no-gold": 0.02,
+        "5a7716ee55429937353601cc#no-gold": 0.02,
+        "5a771e3255429966f1a36c78#no-gold": 0.02,
+        "5a7732dc55429972597f149b#no-gold": 0.15,
+        "5a7735f55542994aec3b7226#no-gold": 0.52,
+        "5a773d8955429966f1a36cc4#no-gold": 0.18,
+        "5a7760165542993569682d74#no-gold": 0.04,
+        "5a77aa095542995d83181260#no-gold": 0.05,
+        "5a78a7025542990784727710#no-gold": 0.06,
+        "5a78e3b955429974737f78f1#no-gold": 0.05,
+        "5a793f505542994bb9456fd1#no-gold": 0.02,
+        "5a794f8155429970f5fffe95#no-gold": 0.06,
+        "5a79be0e5542994f819ef084#no-gold": 0.05,
+        "5a7a2ec35542990783324eae#no-gold": 0.16,
+        "5a7a33a35542994f819ef14c#no-gold": 0.03,
+        "5a7b177b55429927d897bf35#no-gold": 0.02,
+        "5a7b1c0a55429931da12c9c9#no-gold": 0.02,
+        "5a7b5aff55429931da12ca6d#no-gold": 0.12,
+        "5a7b7ff75542995eb53be93d#no-gold": 0.06,
+        "5a7b88165542997c3ec971fe#no-gold": 0.04,
+        "5a7bc0755542995eb53be9a5#no-gold": 0.52,
+        "5a7bc42e554299294a54aabe#no-gold": 0.02,
+        "5a7c9f325542990527d554e6#no-gold": 0.05,
+        "5a7cefcf55429909bec768af#no-gold": 0.08,
+        "5a7d2b2b5542995ed0d1661b#no-gold": 0.03,
+        "5a7dafe15542991319bc93f3#no-gold": 0.23,
+        "5a7dbf4e5542990b8f503a68#no-gold": 0.05,
+        "5a7f00b455429930675135f1#no-gold": 0.19,
+        "5a7f7b365542992097ad2f80#no-gold": 0.03,
+        "5a7f87755542994857a76769#no-gold": 0.02,
+        "5a802ff25542992bc0c4a6d2#no-gold": 0.02,
+        "5a8078e95542992bc0c4a72c#no-gold": 0.04,
+        "5a808afb5542992bc0c4a76b#no-gold": 0.12,
+        "5a80b35c5542992bc0c4a7b8#no-gold": 0.02,
+        "5a82ffe755429940e5e1a949#no-gold": 0.02,
+        "5a832f9d5542993344745fe4#no-gold": 0.08,
+        "5a8333115542993344745feb#no-gold": 0.14,
+        "5a8398405542993344746050#no-gold": 0.05,
+        "5a83ef745542996488c2e4f8#no-gold": 0.05,
+        "5a849cc95542997175ce1efa#no-gold": 0.02,
+        "5a84fd085542994c784ddaba#no-gold": 0.1,
+        "5a85c41a5542994c784ddb7a#no-gold": 0.09,
+        "5a867089554299211dda2b30#no-gold": 0.1,
+        "5a8671e95542994775f60763#no-gold": 0.09,
+        "5a871a5e5542996432c5721e#no-gold": 0.03,
+        "5a8799c55542996e4f308877#no-gold": 0.04,
+        "5a8834f05542994846c1ce26#no-gold": 0.03,
+        "5a886b7555429938390d3f4d#no-gold": 0.02,
+        "5a888fe6554299206df2b2f7#no-gold": 0.24,
+        "5a88a8f4554299206df2b320#no-gold": 0.07,
+        "5a89a92a55429946c8d6e98c#no-gold": 0.09,
+        "5a89ddf25542992e4fca83ff#no-gold": 0.07,
+        "5a89e85c5542992e4fca846f#no-gold": 0.02,
+        "5a89e92c5542993b751ca9af#no-gold": 0.04,
+        "5a8a03245542992e4fca84d5#no-gold": 0.75,
+        "5a8b027e55429950cd6afc45#no-gold": 0.03,
+        "5a8b128455429971feec463b#no-gold": 0.16,
+        "5a8b97485542995d1e6f140f#no-gold": 0.09,
+        "5a8c6d4e5542996e8ac88aa6#no-gold": 0.12,
+        "5a8c78a8554299585d9e36bc#no-gold": 0.39,
+        "5a8c9164554299653c1aa0c1#no-gold": 0.15,
+        "5a8cc08455429941ae14deea#no-gold": 0.07,
+        "5a8d7e1055429941ae14dfd8#no-gold": 0.38,
+        "5a8dd47c5542995a26add3fa#no-gold": 0.16
+      }
+    },
+    "2wiki": {
+      "dataset": "2wiki",
+      "run_id": "cx_abstaindev-2wiki-dev-20261127-215301",
+      "dev_answerable": 200,
+      "dev_removed": 75,
+      "invalid": 0,
+      "old_threshold": 0.3,
+      "old_point": {
+        "threshold": 0.3,
+        "false_abstention": 0.105,
+        "true_abstention": 0.92
+      },
+      "chosen": {
+        "threshold": 0.11,
+        "false_abstention": 0.05,
+        "true_abstention": 0.64
+      },
+      "sweep": [
+        {
+          "threshold": 0.0,
+          "false_abstention": 0.0,
+          "true_abstention": 0.0
+        },
+        {
+          "threshold": 0.01,
+          "false_abstention": 0.0,
+          "true_abstention": 0.0
+        },
+        {
+          "threshold": 0.02,
+          "false_abstention": 0.0,
+          "true_abstention": 0.02666666666666667
+        },
+        {
+          "threshold": 0.03,
+          "false_abstention": 0.0,
+          "true_abstention": 0.18666666666666668
+        },
+        {
+          "threshold": 0.04,
+          "false_abstention": 0.0,
+          "true_abstention": 0.32
+        },
+        {
+          "threshold": 0.05,
+          "false_abstention": 0.0,
+          "true_abstention": 0.37333333333333335
+        },
+        {
+          "threshold": 0.06,
+          "false_abstention": 0.01,
+          "true_abstention": 0.41333333333333333
+        },
+        {
+          "threshold": 0.07,
+          "false_abstention": 0.015,
+          "true_abstention": 0.4666666666666667
+        },
+        {
+          "threshold": 0.08,
+          "false_abstention": 0.025,
+          "true_abstention": 0.52
+        },
+        {
+          "threshold": 0.09,
+          "false_abstention": 0.04,
+          "true_abstention": 0.6
+        },
+        {
+          "threshold": 0.1,
+          "false_abstention": 0.05,
+          "true_abstention": 0.6266666666666667
+        },
+        {
+          "threshold": 0.11,
+          "false_abstention": 0.05,
+          "true_abstention": 0.64
+        },
+        {
+          "threshold": 0.12,
+          "false_abstention": 0.06,
+          "true_abstention": 0.6933333333333334
+        },
+        {
+          "threshold": 0.13,
+          "false_abstention": 0.065,
+          "true_abstention": 0.76
+        },
+        {
+          "threshold": 0.14,
+          "false_abstention": 0.07,
+          "true_abstention": 0.7733333333333333
+        },
+        {
+          "threshold": 0.15,
+          "false_abstention": 0.08,
+          "true_abstention": 0.7866666666666666
+        },
+        {
+          "threshold": 0.16,
+          "false_abstention": 0.08,
+          "true_abstention": 0.8133333333333334
+        },
+        {
+          "threshold": 0.17,
+          "false_abstention": 0.085,
+          "true_abstention": 0.8133333333333334
+        },
+        {
+          "threshold": 0.18,
+          "false_abstention": 0.09,
+          "true_abstention": 0.84
+        },
+        {
+          "threshold": 0.19,
+          "false_abstention": 0.095,
+          "true_abstention": 0.8533333333333334
+        },
+        {
+          "threshold": 0.2,
+          "false_abstention": 0.095,
+          "true_abstention": 0.8666666666666667
+        },
+        {
+          "threshold": 0.21,
+          "false_abstention": 0.095,
+          "true_abstention": 0.8666666666666667
+        },
+        {
+          "threshold": 0.22,
+          "false_abstention": 0.095,
+          "true_abstention": 0.88
+        },
+        {
+          "threshold": 0.23,
+          "false_abstention": 0.095,
+          "true_abstention": 0.88
+        },
+        {
+          "threshold": 0.24,
+          "false_abstention": 0.095,
+          "true_abstention": 0.8933333333333333
+        },
+        {
+          "threshold": 0.25,
+          "false_abstention": 0.095,
+          "true_abstention": 0.8933333333333333
+        },
+        {
+          "threshold": 0.26,
+          "false_abstention": 0.095,
+          "true_abstention": 0.9066666666666666
+        },
+        {
+          "threshold": 0.27,
+          "false_abstention": 0.1,
+          "true_abstention": 0.9066666666666666
+        },
+        {
+          "threshold": 0.28,
+          "false_abstention": 0.1,
+          "true_abstention": 0.9066666666666666
+        },
+        {
+          "threshold": 0.29,
+          "false_abstention": 0.105,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.3,
+          "false_abstention": 0.105,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.31,
+          "false_abstention": 0.11,
+          "true_abstention": 0.92
+        },
+        {
+          "threshold": 0.32,
+          "false_abstention": 0.11,
+          "true_abstention": 0.9333333333333333
+        },
+        {
+          "threshold": 0.33,
+          "false_abstention": 0.11,
+          "true_abstention": 0.9333333333333333
+        },
+        {
+          "threshold": 0.34,
+          "false_abstention": 0.11,
+          "true_abstention": 0.9333333333333333
+        },
+        {
+          "threshold": 0.35,
+          "false_abstention": 0.12,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.36,
+          "false_abstention": 0.12,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.37,
+          "false_abstention": 0.12,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.38,
+          "false_abstention": 0.13,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.39,
+          "false_abstention": 0.13,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.4,
+          "false_abstention": 0.13,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.41,
+          "false_abstention": 0.135,
+          "true_abstention": 0.9466666666666667
+        },
+        {
+          "threshold": 0.42,
+          "false_abstention": 0.135,
+          "true_abstention": 0.96
+        },
+        {
+          "threshold": 0.43,
+          "false_abstention": 0.135,
+          "true_abstention": 0.96
+        },
+        {
+          "threshold": 0.44,
+          "false_abstention": 0.135,
+          "true_abstention": 0.96
+        },
+        {
+          "threshold": 0.45,
+          "false_abstention": 0.14,
+          "true_abstention": 0.96
+        },
+        {
+          "threshold": 0.46,
+          "false_abstention": 0.14,
+          "true_abstention": 0.96
+        },
+        {
+          "threshold": 0.47,
+          "false_abstention": 0.14,
+          "true_abstention": 0.9733333333333334
+        },
+        {
+          "threshold": 0.48,
+          "false_abstention": 0.14,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.49,
+          "false_abstention": 0.145,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.5,
+          "false_abstention": 0.15,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.51,
+          "false_abstention": 0.15,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.52,
+          "false_abstention": 0.16,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.53,
+          "false_abstention": 0.16,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.54,
+          "false_abstention": 0.165,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.55,
+          "false_abstention": 0.165,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.56,
+          "false_abstention": 0.165,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.57,
+          "false_abstention": 0.175,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.58,
+          "false_abstention": 0.175,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.59,
+          "false_abstention": 0.175,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.6,
+          "false_abstention": 0.175,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.61,
+          "false_abstention": 0.18,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.62,
+          "false_abstention": 0.18,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.63,
+          "false_abstention": 0.18,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.64,
+          "false_abstention": 0.18,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.65,
+          "false_abstention": 0.185,
+          "true_abstention": 0.9866666666666667
+        },
+        {
+          "threshold": 0.66,
+          "false_abstention": 0.195,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.67,
+          "false_abstention": 0.195,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.68,
+          "false_abstention": 0.2,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.69,
+          "false_abstention": 0.205,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.7,
+          "false_abstention": 0.215,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.71,
+          "false_abstention": 0.215,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.72,
+          "false_abstention": 0.22,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.73,
+          "false_abstention": 0.235,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.74,
+          "false_abstention": 0.24,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.75,
+          "false_abstention": 0.25,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.76,
+          "false_abstention": 0.27,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.77,
+          "false_abstention": 0.275,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.78,
+          "false_abstention": 0.28,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.79,
+          "false_abstention": 0.285,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.8,
+          "false_abstention": 0.29,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.81,
+          "false_abstention": 0.305,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.82,
+          "false_abstention": 0.32,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.83,
+          "false_abstention": 0.34,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.84,
+          "false_abstention": 0.34,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.85,
+          "false_abstention": 0.345,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.86,
+          "false_abstention": 0.365,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.87,
+          "false_abstention": 0.385,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.88,
+          "false_abstention": 0.4,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.89,
+          "false_abstention": 0.42,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.9,
+          "false_abstention": 0.455,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.91,
+          "false_abstention": 0.465,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.92,
+          "false_abstention": 0.485,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.93,
+          "false_abstention": 0.5,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.94,
+          "false_abstention": 0.54,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.95,
+          "false_abstention": 0.59,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.96,
+          "false_abstention": 0.65,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.97,
+          "false_abstention": 0.755,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.98,
+          "false_abstention": 0.86,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 0.99,
+          "false_abstention": 1.0,
+          "true_abstention": 1.0
+        },
+        {
+          "threshold": 1.0,
+          "false_abstention": 1.0,
+          "true_abstention": 1.0
+        }
+      ],
+      "probabilities": {
+        "019bed300bde11eba7f7acde48001122": 0.96,
+        "05c006780baf11ebab90acde48001122": 0.89,
+        "07aae62e0baf11ebab90acde48001122": 0.18,
+        "086456d308fc11ebbdadac1f6bf848b6": 0.97,
+        "08e3093e0bde11eba7f7acde48001122": 0.96,
+        "0a5b81a20bdd11eba7f7acde48001122": 0.95,
+        "0dedb0de0bdc11eba7f7acde48001122": 0.96,
+        "0f1b63fa0bde11eba7f7acde48001122": 0.97,
+        "104273d60bde11eba7f7acde48001122": 0.98,
+        "131a6988086411ebbd5eac1f6bf848b6": 0.98,
+        "13ea988a0bdc11eba7f7acde48001122": 0.97,
+        "1581424008a111ebbd78ac1f6bf848b6": 0.72,
+        "163260e608bc11ebbd88ac1f6bf848b6": 0.95,
+        "164376040bde11eba7f7acde48001122": 0.56,
+        "16b3e34d085711ebbd59ac1f6bf848b6": 0.98,
+        "16c457c20bdb11eba7f7acde48001122": 0.53,
+        "16e3893008ac11ebbd82ac1f6bf848b6": 0.82,
+        "172fd661094811ebbdaeac1f6bf848b6": 0.85,
+        "17f38e8208cb11ebbd92ac1f6bf848b6": 0.93,
+        "1a5823a1088e11ebbd70ac1f6bf848b6": 0.14,
+        "1c76145a0bde11eba7f7acde48001122": 0.84,
+        "1d77753308bf11ebbd8aac1f6bf848b6": 0.97,
+        "1f77cec108ad11ebbd83ac1f6bf848b6": 0.69,
+        "1f94954908b011ebbd84ac1f6bf848b6": 0.98,
+        "200805ca0bb011ebab90acde48001122": 0.89,
+        "22606f5a0bde11eba7f7acde48001122": 0.49,
+        "227adf2c086c11ebbd60ac1f6bf848b6": 0.16,
+        "25f490680bdb11eba7f7acde48001122": 0.75,
+        "2614d9b5088311ebbd6dac1f6bf848b6": 0.89,
+        "27e788100bb011ebab90acde48001122": 0.95,
+        "2836a1de0bdd11eba7f7acde48001122": 0.96,
+        "28888b78088311ebbd6dac1f6bf848b6": 0.94,
+        "2973264e08b811ebbd88ac1f6bf848b6": 0.37,
+        "298320ae0bdc11eba7f7acde48001122": 0.97,
+        "2d5d6a2208be11ebbd8aac1f6bf848b6": 0.94,
+        "2eb8fc9c08b211ebbd85ac1f6bf848b6": 0.44,
+        "2fa728f20bde11eba7f7acde48001122": 0.26,
+        "3141b8ae086d11ebbd61ac1f6bf848b6": 0.69,
+        "3549a13c0bdd11eba7f7acde48001122": 0.93,
+        "371c1d5e0bde11eba7f7acde48001122": 0.97,
+        "3738760b085c11ebbd5cac1f6bf848b6": 0.97,
+        "397c730e0bda11eba7f7acde48001122": 0.17,
+        "3ac46dd20baf11ebab90acde48001122": 0.85,
+        "3afdad9c086f11ebbd62ac1f6bf848b6": 0.98,
+        "3c66378808a711ebbd7fac1f6bf848b6": 0.98,
+        "434dea7708d211ebbd95ac1f6bf848b6": 0.9,
+        "43a4db600bde11eba7f7acde48001122": 0.85,
+        "43acd28e0bde11eba7f7acde48001122": 0.11,
+        "44fe8eae09c211ebbdb0ac1f6bf848b6": 0.96,
+        "46bd0bd6087511ebbd67ac1f6bf848b6": 0.78,
+        "48ad0aca0bb011ebab90acde48001122": 0.68,
+        "4a8ec2e00bdb11eba7f7acde48001122": 0.75,
+        "4aa99cc3089e11ebbd78ac1f6bf848b6": 0.34,
+        "4c17ce2a0bdd11eba7f7acde48001122": 0.81,
+        "4f84536c0bdd11eba7f7acde48001122": 0.96,
+        "4fdda314089411ebbd75ac1f6bf848b6": 0.86,
+        "5108efaa088511ebbd6dac1f6bf848b6": 0.75,
+        "52d0c351086511ebbd5eac1f6bf848b6": 0.95,
+        "543bbebc0bde11eba7f7acde48001122": 0.81,
+        "553dcc7a0bdd11eba7f7acde48001122": 0.94,
+        "562aab540baf11ebab90acde48001122": 0.88,
+        "57348a9e091811ebbdaeac1f6bf848b6": 0.95,
+        "5953e3b0091111ebbdadac1f6bf848b6": 0.96,
+        "59ad2d780bdd11eba7f7acde48001122": 0.72,
+        "5a04c61108f011ebbda8ac1f6bf848b6": 0.98,
+        "5a9ca2660bda11eba7f7acde48001122": 0.96,
+        "5af6bd4e08d511ebbd98ac1f6bf848b6": 0.93,
+        "5d8037920bb011ebab90acde48001122": 0.71,
+        "5e9a065e088f11ebbd72ac1f6bf848b6": 0.77,
+        "61644425091011ebbdadac1f6bf848b6": 0.97,
+        "6344d3e6089911ebbd77ac1f6bf848b6": 0.94,
+        "6392cf220bde11eba7f7acde48001122": 0.98,
+        "63a24046084c11ebbd56ac1f6bf848b6": 0.86,
+        "63e8344e085511ebbd59ac1f6bf848b6": 0.98,
+        "65fa28440bdb11eba7f7acde48001122": 0.4,
+        "67f15b1a095611ebbdaeac1f6bf848b6": 0.98,
+        "69319c9e08d011ebbd95ac1f6bf848b6": 0.88,
+        "694bc6fa0bdc11eba7f7acde48001122": 0.08,
+        "696ef1dc0bde11eba7f7acde48001122": 0.14,
+        "6983889c08d011ebbd95ac1f6bf848b6": 0.76,
+        "69e2bbe0094411ebbdaeac1f6bf848b6": 0.98,
+        "6a6d24740bb011ebab90acde48001122": 0.65,
+        "6a74a9880bb011ebab90acde48001122": 0.96,
+        "6ad78d00086311ebbd5eac1f6bf848b6": 0.96,
+        "6b6fd02a0baf11ebab90acde48001122": 0.73,
+        "6b83c88e088d11ebbd70ac1f6bf848b6": 0.82,
+        "6bccf2a1088c11ebbd6fac1f6bf848b6": 0.93,
+        "6df147200bdc11eba7f7acde48001122": 0.05,
+        "6e88d85e0bde11eba7f7acde48001122": 0.94,
+        "6ef4eb40085f11ebbd5cac1f6bf848b6": 0.91,
+        "6efc25160bde11eba7f7acde48001122": 0.8,
+        "6ffbadeb08d911ebbd9cac1f6bf848b6": 0.95,
+        "70ec660c0bdd11eba7f7acde48001122": 0.96,
+        "70ef2e500bdd11eba7f7acde48001122": 0.88,
+        "718d2c440bde11eba7f7acde48001122": 0.95,
+        "76e3dad00bde11eba7f7acde48001122": 0.98,
+        "772e74ec0bb011ebab90acde48001122": 0.75,
+        "77dcc8ee0bb011ebab90acde48001122": 0.87,
+        "77fd1ca20bb011ebab90acde48001122": 0.67,
+        "791a6e4d087111ebbd63ac1f6bf848b6": 0.89,
+        "79c0939e0baf11ebab90acde48001122": 0.07,
+        "7a0cae0608b611ebbd88ac1f6bf848b6": 0.92,
+        "7a93fcee0bdb11eba7f7acde48001122": 0.65,
+        "7e6e90cc088911ebbd6eac1f6bf848b6": 0.96,
+        "83938bc8084c11ebbd56ac1f6bf848b6": 0.97,
+        "843cd4520bd911eba7f7acde48001122": 0.97,
+        "860a5f980bd911eba7f7acde48001122": 0.96,
+        "86fcf5a00bd911eba7f7acde48001122": 0.91,
+        "8738be5c0bdc11eba7f7acde48001122": 0.96,
+        "87e34cd908ac11ebbd83ac1f6bf848b6": 0.98,
+        "882f660e0bdb11eba7f7acde48001122": 0.3,
+        "88fd0c0c0bdc11eba7f7acde48001122": 0.97,
+        "897bcb4a0bb011ebab90acde48001122": 0.94,
+        "8980fef608ab11ebbd82ac1f6bf848b6": 0.89,
+        "8a04d7ec0bdc11eba7f7acde48001122": 0.87,
+        "8bb8b730085211ebbd58ac1f6bf848b6": 0.97,
+        "92d51c3a0bda11eba7f7acde48001122": 0.94,
+        "94c911b00bb011ebab90acde48001122": 0.34,
+        "998f8786089711ebbd77ac1f6bf848b6": 0.8,
+        "99cdfa6f097c11ebbdb0ac1f6bf848b6": 0.98,
+        "9b9e6cc40bdd11eba7f7acde48001122": 0.93,
+        "9bdc27880bda11eba7f7acde48001122": 0.92,
+        "9bf1d3960bdd11eba7f7acde48001122": 0.06,
+        "9cbb70ea097111ebbdb0ac1f6bf848b6": 0.96,
+        "9fdd6a9408b811ebbd88ac1f6bf848b6": 0.98,
+        "a18d5b7008a311ebbd7bac1f6bf848b6": 0.98,
+        "a3fec82e0bdc11eba7f7acde48001122": 0.89,
+        "a4138ac3087911ebbd67ac1f6bf848b6": 0.79,
+        "a4f3103c0baf11ebab90acde48001122": 0.85,
+        "a529748f08f211ebbdaaac1f6bf848b6": 0.98,
+        "a56c1bd7087a11ebbd67ac1f6bf848b6": 0.95,
+        "a6fb9ed0095311ebbdaeac1f6bf848b6": 0.98,
+        "a87bbb8e089211ebbd73ac1f6bf848b6": 0.51,
+        "a8b954da0bda11eba7f7acde48001122": 0.07,
+        "a96d7d62085c11ebbd5cac1f6bf848b6": 0.94,
+        "aa0bb4660bdc11eba7f7acde48001122": 0.05,
+        "aaf3941c0bdb11eba7f7acde48001122": 0.97,
+        "ac4de5220bdd11eba7f7acde48001122": 0.09,
+        "acbf27ee089211ebbd73ac1f6bf848b6": 0.37,
+        "ad193b1808b411ebbd88ac1f6bf848b6": 0.94,
+        "ae409c19092e11ebbdaeac1f6bf848b6": 0.97,
+        "b09a1e79088d11ebbd70ac1f6bf848b6": 0.98,
+        "b2ee1a30087e11ebbd6bac1f6bf848b6": 0.98,
+        "b4999c400bdc11eba7f7acde48001122": 0.97,
+        "b593d864097911ebbdb0ac1f6bf848b6": 0.93,
+        "b80e0520088811ebbd6eac1f6bf848b6": 0.96,
+        "b890f2420bd911eba7f7acde48001122": 0.97,
+        "bc1d1d10095011ebbdaeac1f6bf848b6": 0.98,
+        "bc7c589d08aa11ebbd80ac1f6bf848b6": 0.96,
+        "bccc1f0a088f11ebbd72ac1f6bf848b6": 0.82,
+        "bf514e0208db11ebbd9cac1f6bf848b6": 0.74,
+        "bf5c81fa0bdd11eba7f7acde48001122": 0.86,
+        "bf880fd808b711ebbd88ac1f6bf848b6": 0.11,
+        "c1aab4db094f11ebbdaeac1f6bf848b6": 0.94,
+        "c1d45a9e0baf11ebab90acde48001122": 0.09,
+        "c202011808c811ebbd92ac1f6bf848b6": 0.98,
+        "c2d94e500bdb11eba7f7acde48001122": 0.97,
+        "c2edf440089811ebbd77ac1f6bf848b6": 0.92,
+        "c305f0c008a911ebbd80ac1f6bf848b6": 0.98,
+        "c477273c0bdb11eba7f7acde48001122": 0.12,
+        "c4854c61086e11ebbd62ac1f6bf848b6": 0.72,
+        "c5d5e525088811ebbd6eac1f6bf848b6": 0.64,
+        "c6a69b620bdd11eba7f7acde48001122": 0.74,
+        "c83aa11c0bdd11eba7f7acde48001122": 0.51,
+        "c8bf966c090d11ebbdadac1f6bf848b6": 0.97,
+        "cd05ac2e08bc11ebbd89ac1f6bf848b6": 0.13,
+        "cd2695c608c411ebbd8eac1f6bf848b6": 0.97,
+        "ce5bfc90086c11ebbd61ac1f6bf848b6": 0.96,
+        "ceadeee60bdd11eba7f7acde48001122": 0.93,
+        "d09aface0baf11ebab90acde48001122": 0.91,
+        "d10f0894089c11ebbd78ac1f6bf848b6": 0.98,
+        "d179bd6c0bdd11eba7f7acde48001122": 0.95,
+        "d39db00008c711ebbd91ac1f6bf848b6": 0.98,
+        "d6e0f7f00bda11eba7f7acde48001122": 0.48,
+        "d74f1b45088911ebbd6eac1f6bf848b6": 0.97,
+        "d84ac9c608c011ebbd8aac1f6bf848b6": 0.82,
+        "d85864ee0bdd11eba7f7acde48001122": 0.81,
+        "d933980c0bdd11eba7f7acde48001122": 0.08,
+        "df14cd5308ec11ebbda7ac1f6bf848b6": 0.97,
+        "e07720840bdd11eba7f7acde48001122": 0.9,
+        "e2a4192a0bdd11eba7f7acde48001122": 0.87,
+        "e41a95580bd911eba7f7acde48001122": 0.88,
+        "e507406a087d11ebbd6bac1f6bf848b6": 0.91,
+        "e8b086280bdd11eba7f7acde48001122": 0.95,
+        "e92f53940bd911eba7f7acde48001122": 0.93,
+        "e95af96908e611ebbda5ac1f6bf848b6": 0.56,
+        "eebc066c08c411ebbd8eac1f6bf848b6": 0.28,
+        "f039852a0bdd11eba7f7acde48001122": 0.96,
+        "f4c977620bdd11eba7f7acde48001122": 0.96,
+        "f5474f980bdd11eba7f7acde48001122": 0.6,
+        "f586c9d208d011ebbd95ac1f6bf848b6": 0.96,
+        "f5e3b9ca0bdb11eba7f7acde48001122": 0.08,
+        "f643f9180bd911eba7f7acde48001122": 0.95,
+        "f9dcb4a60bda11eba7f7acde48001122": 0.86,
+        "fc63163e089711ebbd77ac1f6bf848b6": 0.98,
+        "fd316388090f11ebbdadac1f6bf848b6": 0.98,
+        "fd5b20340bdc11eba7f7acde48001122": 0.95,
+        "fd9a8e0608c411ebbd8eac1f6bf848b6": 0.8,
+        "fde98cf308a311ebbd7cac1f6bf848b6": 0.89,
+        "ffadb950086c11ebbd61ac1f6bf848b6": 0.98,
+        "019bed300bde11eba7f7acde48001122#no-gold": 0.02,
+        "05c006780baf11ebab90acde48001122#no-gold": 0.41,
+        "07aae62e0baf11ebab90acde48001122#no-gold": 0.03,
+        "086456d308fc11ebbdadac1f6bf848b6#no-gold": 0.07,
+        "08e3093e0bde11eba7f7acde48001122#no-gold": 0.03,
+        "0a5b81a20bdd11eba7f7acde48001122#no-gold": 0.12,
+        "0dedb0de0bdc11eba7f7acde48001122#no-gold": 0.11,
+        "0f1b63fa0bde11eba7f7acde48001122#no-gold": 0.25,
+        "104273d60bde11eba7f7acde48001122#no-gold": 0.11,
+        "131a6988086411ebbd5eac1f6bf848b6#no-gold": 0.03,
+        "13ea988a0bdc11eba7f7acde48001122#no-gold": 0.31,
+        "1581424008a111ebbd78ac1f6bf848b6#no-gold": 0.11,
+        "163260e608bc11ebbd88ac1f6bf848b6#no-gold": 0.03,
+        "164376040bde11eba7f7acde48001122#no-gold": 0.21,
+        "16b3e34d085711ebbd59ac1f6bf848b6#no-gold": 0.03,
+        "16c457c20bdb11eba7f7acde48001122#no-gold": 0.03,
+        "16e3893008ac11ebbd82ac1f6bf848b6#no-gold": 0.15,
+        "172fd661094811ebbdaeac1f6bf848b6#no-gold": 0.08,
+        "17f38e8208cb11ebbd92ac1f6bf848b6#no-gold": 0.1,
+        "1a5823a1088e11ebbd70ac1f6bf848b6#no-gold": 0.02,
+        "1c76145a0bde11eba7f7acde48001122#no-gold": 0.14,
+        "1d77753308bf11ebbd8aac1f6bf848b6#no-gold": 0.06,
+        "1f77cec108ad11ebbd83ac1f6bf848b6#no-gold": 0.11,
+        "1f94954908b011ebbd84ac1f6bf848b6#no-gold": 0.07,
+        "200805ca0bb011ebab90acde48001122#no-gold": 0.65,
+        "22606f5a0bde11eba7f7acde48001122#no-gold": 0.02,
+        "227adf2c086c11ebbd60ac1f6bf848b6#no-gold": 0.12,
+        "25f490680bdb11eba7f7acde48001122#no-gold": 0.04,
+        "2614d9b5088311ebbd6dac1f6bf848b6#no-gold": 0.03,
+        "27e788100bb011ebab90acde48001122#no-gold": 0.23,
+        "2836a1de0bdd11eba7f7acde48001122#no-gold": 0.12,
+        "28888b78088311ebbd6dac1f6bf848b6#no-gold": 0.13,
+        "2973264e08b811ebbd88ac1f6bf848b6#no-gold": 0.08,
+        "298320ae0bdc11eba7f7acde48001122#no-gold": 0.03,
+        "2d5d6a2208be11ebbd8aac1f6bf848b6#no-gold": 0.08,
+        "2eb8fc9c08b211ebbd85ac1f6bf848b6#no-gold": 0.12,
+        "2fa728f20bde11eba7f7acde48001122#no-gold": 0.46,
+        "3141b8ae086d11ebbd61ac1f6bf848b6#no-gold": 0.04,
+        "3549a13c0bdd11eba7f7acde48001122#no-gold": 0.08,
+        "371c1d5e0bde11eba7f7acde48001122#no-gold": 0.02,
+        "3738760b085c11ebbd5cac1f6bf848b6#no-gold": 0.02,
+        "397c730e0bda11eba7f7acde48001122#no-gold": 0.02,
+        "3ac46dd20baf11ebab90acde48001122#no-gold": 0.03,
+        "3afdad9c086f11ebbd62ac1f6bf848b6#no-gold": 0.05,
+        "3c66378808a711ebbd7fac1f6bf848b6#no-gold": 0.05,
+        "434dea7708d211ebbd95ac1f6bf848b6#no-gold": 0.01,
+        "43a4db600bde11eba7f7acde48001122#no-gold": 0.09,
+        "43acd28e0bde11eba7f7acde48001122#no-gold": 0.18,
+        "44fe8eae09c211ebbdb0ac1f6bf848b6#no-gold": 0.04,
+        "46bd0bd6087511ebbd67ac1f6bf848b6#no-gold": 0.28,
+        "48ad0aca0bb011ebab90acde48001122#no-gold": 0.34,
+        "4a8ec2e00bdb11eba7f7acde48001122#no-gold": 0.07,
+        "4aa99cc3089e11ebbd78ac1f6bf848b6#no-gold": 0.19,
+        "4c17ce2a0bdd11eba7f7acde48001122#no-gold": 0.03,
+        "4f84536c0bdd11eba7f7acde48001122#no-gold": 0.17,
+        "4fdda314089411ebbd75ac1f6bf848b6#no-gold": 0.02,
+        "5108efaa088511ebbd6dac1f6bf848b6#no-gold": 0.06,
+        "52d0c351086511ebbd5eac1f6bf848b6#no-gold": 0.06,
+        "543bbebc0bde11eba7f7acde48001122#no-gold": 0.08,
+        "553dcc7a0bdd11eba7f7acde48001122#no-gold": 0.04,
+        "562aab540baf11ebab90acde48001122#no-gold": 0.47,
+        "57348a9e091811ebbdaeac1f6bf848b6#no-gold": 0.12,
+        "5953e3b0091111ebbdadac1f6bf848b6#no-gold": 0.07,
+        "59ad2d780bdd11eba7f7acde48001122#no-gold": 0.02,
+        "5a04c61108f011ebbda8ac1f6bf848b6#no-gold": 0.01,
+        "5a9ca2660bda11eba7f7acde48001122#no-gold": 0.17,
+        "5af6bd4e08d511ebbd98ac1f6bf848b6#no-gold": 0.02,
+        "5d8037920bb011ebab90acde48001122#no-gold": 0.08,
+        "5e9a065e088f11ebbd72ac1f6bf848b6#no-gold": 0.06,
+        "61644425091011ebbdadac1f6bf848b6#no-gold": 0.02,
+        "6344d3e6089911ebbd77ac1f6bf848b6#no-gold": 0.02,
+        "6392cf220bde11eba7f7acde48001122#no-gold": 0.15,
+        "63a24046084c11ebbd56ac1f6bf848b6#no-gold": 0.09,
+        "63e8344e085511ebbd59ac1f6bf848b6#no-gold": 0.02,
+        "65fa28440bdb11eba7f7acde48001122#no-gold": 0.05
+      }
+    }
+  }
+}

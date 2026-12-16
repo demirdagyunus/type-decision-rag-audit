@@ -1,0 +1,958 @@
+{
+  "c2": {
+    "a2_filter": {
+      "cloudflare/clef": {
+        "n": 1000,
+        "accuracy_all": 0.721,
+        "accuracy_top_10": 0.9,
+        "min_confidence_top_10": 0.9461,
+        "accuracy_top_20": 0.86,
+        "min_confidence_top_20": 0.923,
+        "accuracy_top_50": 0.778,
+        "min_confidence_top_50": 0.8263
+      },
+      "cloudflare/clef-flash": {
+        "n": 1000,
+        "accuracy_all": 0.823,
+        "accuracy_top_10": 0.95,
+        "min_confidence_top_10": 0.8996999999999999,
+        "accuracy_top_20": 0.94,
+        "min_confidence_top_20": 0.8791,
+        "accuracy_top_50": 0.932,
+        "min_confidence_top_50": 0.8149
+      },
+      "meta-llama/llama-3.3-70b-instruct": {
+        "n": 1000,
+        "accuracy_all": 0.841,
+        "accuracy_top_10": 0.99,
+        "min_confidence_top_10": 0.9999999778405106,
+        "accuracy_top_20": 0.99,
+        "min_confidence_top_20": 0.9999999226557776,
+        "accuracy_top_50": 0.972,
+        "min_confidence_top_50": 0.9999952149055051
+      },
+      "openai/gpt-oss-120b": {
+        "n": 676,
+        "accuracy_all": 0.8402366863905325,
+        "accuracy_top_10": 0.8382352941176471,
+        "min_confidence_top_10": 1.0,
+        "accuracy_top_20": 0.8222222222222222,
+        "min_confidence_top_20": 1.0,
+        "accuracy_top_50": 0.8402366863905325,
+        "min_confidence_top_50": 0.9999999992417439
+      },
+      "qwen/qwen3-14b": {
+        "n": 1000,
+        "accuracy_all": 0.804,
+        "accuracy_top_10": 0.97,
+        "min_confidence_top_10": 0.999999999265073,
+        "accuracy_top_20": 0.97,
+        "min_confidence_top_20": 0.999999997664407,
+        "accuracy_top_50": 0.922,
+        "min_confidence_top_50": 0.9999998975355556
+      },
+      "typesafe/jev-1.14": {
+        "n": 1000,
+        "accuracy_all": 0.876,
+        "accuracy_top_10": 0.99,
+        "min_confidence_top_10": 0.98,
+        "accuracy_top_20": 0.99,
+        "min_confidence_top_20": 0.97,
+        "accuracy_top_50": 0.964,
+        "min_confidence_top_50": 0.9
+      }
+    },
+    "a3a": {
+      "cloudflare/clef": {
+        "n": 200,
+        "accuracy_all": 0.6,
+        "accuracy_top_10": 0.8,
+        "min_confidence_top_10": 0.8995,
+        "accuracy_top_20": 0.775,
+        "min_confidence_top_20": 0.8528,
+        "accuracy_top_50": 0.73,
+        "min_confidence_top_50": 0.7205
+      },
+      "cloudflare/clef-flash": {
+        "n": 200,
+        "accuracy_all": 0.72,
+        "accuracy_top_10": 0.95,
+        "min_confidence_top_10": 0.9195,
+        "accuracy_top_20": 0.875,
+        "min_confidence_top_20": 0.8997,
+        "accuracy_top_50": 0.84,
+        "min_confidence_top_50": 0.8419
+      },
+      "meta-llama/llama-3.3-70b-instruct": {
+        "n": 200,
+        "accuracy_all": 0.42,
+        "accuracy_top_10": 0.9,
+        "min_confidence_top_10": 0.9999996533672548,
+        "accuracy_top_20": 0.6,
+        "min_confidence_top_20": 0.9999952149055051,
+        "accuracy_top_50": 0.51,
+        "min_confidence_top_50": 0.9997388096898188
+      },
+      "qwen/qwen3-14b": {
+        "n": 200,
+        "accuracy_all": 0.555,
+        "accuracy_top_10": 0.9,
+        "min_confidence_top_10": 0.9999998599477152,
+        "accuracy_top_20": 0.775,
+        "min_confidence_top_20": 0.9999986712221809,
+        "accuracy_top_50": 0.57,
+        "min_confidence_top_50": 0.9999501404060478
+      },
+      "typesafe/jev-1.14": {
+        "n": 200,
+        "accuracy_all": 0.635,
+        "accuracy_top_10": 0.75,
+        "min_confidence_top_10": 0.91,
+        "accuracy_top_20": 0.725,
+        "min_confidence_top_20": 0.87,
+        "accuracy_top_50": 0.72,
+        "min_confidence_top_50": 0.78
+      }
+    },
+    "a3b": {
+      "cloudflare/clef": {
+        "n": 200,
+        "accuracy_all": 0.785,
+        "accuracy_top_10": 0.95,
+        "min_confidence_top_10": 0.9782,
+        "accuracy_top_20": 0.925,
+        "min_confidence_top_20": 0.9715,
+        "accuracy_top_50": 0.9,
+        "min_confidence_top_50": 0.9302
+      },
+      "cloudflare/clef-flash": {
+        "n": 200,
+        "accuracy_all": 0.695,
+        "accuracy_top_10": 0.9,
+        "min_confidence_top_10": 0.9394,
+        "accuracy_top_20": 0.925,
+        "min_confidence_top_20": 0.9175,
+        "accuracy_top_50": 0.86,
+        "min_confidence_top_50": 0.8591
+      },
+      "typesafe/jev-1.14": {
+        "n": 200,
+        "accuracy_all": 0.795,
+        "accuracy_top_10": 1.0,
+        "min_confidence_top_10": 1.0,
+        "accuracy_top_20": 1.0,
+        "min_confidence_top_20": 1.0,
+        "accuracy_top_50": 0.95,
+        "min_confidence_top_50": 0.96
+      }
+    },
+    "a4_abstention": {
+      "cloudflare/clef": {
+        "n": 150,
+        "accuracy_all": 0.8133333333333334,
+        "accuracy_top_10": 0.8666666666666667,
+        "min_confidence_top_10": 0.9826,
+        "accuracy_top_20": 0.9333333333333333,
+        "min_confidence_top_20": 0.9723,
+        "accuracy_top_50": 0.92,
+        "min_confidence_top_50": 0.9272
+      },
+      "cloudflare/clef-flash": {
+        "n": 150,
+        "accuracy_all": 0.7733333333333333,
+        "accuracy_top_10": 0.8666666666666667,
+        "min_confidence_top_10": 0.9382,
+        "accuracy_top_20": 0.9333333333333333,
+        "min_confidence_top_20": 0.9263,
+        "accuracy_top_50": 0.92,
+        "min_confidence_top_50": 0.8509
+      },
+      "meta-llama/llama-3.3-70b-instruct": {
+        "n": 150,
+        "accuracy_all": 0.8066666666666666,
+        "accuracy_top_10": 0.9333333333333333,
+        "min_confidence_top_10": 0.9999999468421502,
+        "accuracy_top_20": 0.9333333333333333,
+        "min_confidence_top_20": 0.9999997897566089,
+        "accuracy_top_50": 0.9066666666666666,
+        "min_confidence_top_50": 0.9999921107355331
+      },
+      "qwen/qwen3-14b": {
+        "n": 150,
+        "accuracy_all": 0.7333333333333333,
+        "accuracy_top_10": 0.8,
+        "min_confidence_top_10": 0.9999999970933076,
+        "accuracy_top_20": 0.9,
+        "min_confidence_top_20": 0.9999999873739035,
+        "accuracy_top_50": 0.8533333333333334,
+        "min_confidence_top_50": 0.9999970055586617
+      },
+      "typesafe/jev-1.14": {
+        "n": 150,
+        "accuracy_all": 0.8266666666666667,
+        "accuracy_top_10": 0.8666666666666667,
+        "min_confidence_top_10": 0.97,
+        "accuracy_top_20": 0.8333333333333334,
+        "min_confidence_top_20": 0.96,
+        "accuracy_top_50": 0.8933333333333333,
+        "min_confidence_top_50": 0.9
+      }
+    },
+    "a5_groundedness": {
+      "meta-llama/llama-3.3-70b-instruct": {
+        "n": 355,
+        "accuracy_all": 0.8619718309859155,
+        "accuracy_top_10": 1.0,
+        "min_confidence_top_10": 0.9999999865595903,
+        "accuracy_top_20": 1.0,
+        "min_confidence_top_20": 0.9999999634651793,
+        "accuracy_top_50": 0.9887640449438202,
+        "min_confidence_top_50": 0.9999996072136592
+      },
+      "qwen/qwen3-14b": {
+        "n": 355,
+        "accuracy_all": 0.895774647887324,
+        "accuracy_top_10": 1.0,
+        "min_confidence_top_10": 0.999999999782756,
+        "accuracy_top_20": 1.0,
+        "min_confidence_top_20": 0.9999999993514292,
+        "accuracy_top_50": 0.9943820224719101,
+        "min_confidence_top_50": 0.9999999810459842
+      },
+      "typesafe/jev-1.14": {
+        "n": 355,
+        "accuracy_all": 0.7492957746478873,
+        "accuracy_top_10": 0.9722222222222222,
+        "min_confidence_top_10": 0.97,
+        "accuracy_top_20": 0.9295774647887324,
+        "min_confidence_top_20": 0.96,
+        "accuracy_top_50": 0.9213483146067416,
+        "min_confidence_top_50": 0.88
+      }
+    }
+  },
+  "c1": {
+    "a2_filter": {
+      "anthropic/claude-haiku-5.5": {
+        "n": 1000,
+        "positive_rate": 0.2,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.16290000000000002,
+          "brier": 0.16296740999999998
+        },
+        "platt": {
+          "ece": 4.078318836056675e-05,
+          "brier": 0.11554958701854898
+        },
+        "isotonic": {
+          "ece": 6.0961906368974734e-05,
+          "brier": 0.1155496279182444
+        }
+      },
+      "anthropic/claude-opus-5.5": {
+        "n": 1000,
+        "positive_rate": 0.2,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.12990000000000004,
+          "brier": 0.12997401000000003
+        },
+        "platt": {
+          "ece": 0.008087234639155838,
+          "brier": 0.08182653807529365
+        },
+        "isotonic": {
+          "ece": 0.008121446960501023,
+          "brier": 0.0818265572766253
+        }
+      },
+      "anthropic/claude-sonnet-5.5": {
+        "n": 1000,
+        "positive_rate": 0.2,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.1639,
+          "brier": 0.16396721000000003
+        },
+        "platt": {
+          "ece": 9.656009782924195e-05,
+          "brier": 0.09550822178426623
+        },
+        "isotonic": {
+          "ece": 0.00010175979242572465,
+          "brier": 0.09550799709372171
+        }
+      },
+      "cloudflare/clef": {
+        "n": 1000,
+        "positive_rate": 0.2,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.27309220000000006,
+          "brier": 0.20282556018000003
+        },
+        "platt": {
+          "ece": 0.020716897047505792,
+          "brier": 0.10704126573704234
+        },
+        "isotonic": {
+          "ece": 0.036392632620627446,
+          "brier": 0.10988561231781617
+        }
+      },
+      "cloudflare/clef-flash": {
+        "n": 1000,
+        "positive_rate": 0.2,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.0606773,
+          "brier": 0.13191544275
+        },
+        "platt": {
+          "ece": 0.03755212042761765,
+          "brier": 0.1313892469395762
+        },
+        "isotonic": {
+          "ece": 0.043070710000307974,
+          "brier": 0.13282224538627457
+        }
+      },
+      "meta-llama/llama-3.3-70b-instruct": {
+        "n": 1000,
+        "positive_rate": 0.2,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.14335142509906393,
+          "brier": 0.14788639354919644
+        },
+        "platt": {
+          "ece": 0.03659574344567465,
+          "brier": 0.11800649222184081
+        },
+        "isotonic": {
+          "ece": 0.041040746859104735,
+          "brier": 0.11753035444301235
+        }
+      },
+      "openai/gpt-5.4-nano": {
+        "n": 1000,
+        "positive_rate": 0.2,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.1999,
+          "brier": 0.19996001000000002
+        },
+        "platt": {
+          "ece": 0.013261197631474889,
+          "brier": 0.1433901545313517
+        },
+        "isotonic": {
+          "ece": 0.013265757918225601,
+          "brier": 0.1433902070270371
+        }
+      },
+      "openai/gpt-oss-120b": {
+        "n": 1000,
+        "positive_rate": 0.2,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.1589,
+          "brier": 0.15896821
+        },
+        "platt": {
+          "ece": 0.03140803965704521,
+          "brier": 0.1320186665253749
+        },
+        "isotonic": {
+          "ece": 0.03140779559017085,
+          "brier": 0.1320205514274219
+        }
+      },
+      "qwen/qwen3-14b": {
+        "n": 1000,
+        "positive_rate": 0.2,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.1871793539004038,
+          "brier": 0.18645016634134134
+        },
+        "platt": {
+          "ece": 0.029072502057448945,
+          "brier": 0.12535387690603794
+        },
+        "isotonic": {
+          "ece": 0.012170440698839234,
+          "brier": 0.12248951752064155
+        }
+      },
+      "qwen/qwen3-30b-a3b-instruct-2507": {
+        "n": 1000,
+        "positive_rate": 0.2,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.24389999999999995,
+          "brier": 0.24395120999999997
+        },
+        "platt": {
+          "ece": 3.770451515891379e-05,
+          "brier": 0.1395327651469139
+        },
+        "isotonic": {
+          "ece": 5.628266526794212e-05,
+          "brier": 0.1395325219165116
+        }
+      },
+      "typesafe/jev-1.14": {
+        "n": 1000,
+        "positive_rate": 0.2,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.08087,
+          "brier": 0.0985627
+        },
+        "platt": {
+          "ece": 0.04673704909846242,
+          "brier": 0.09384848525865772
+        },
+        "isotonic": {
+          "ece": 0.0378790961072324,
+          "brier": 0.09123864988388129
+        }
+      }
+    },
+    "a3a": {
+      "anthropic/claude-haiku-5.5": {
+        "n": 200,
+        "positive_rate": 0.835,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.38989999999999997,
+          "brier": 0.38992201000000004
+        },
+        "platt": {
+          "ece": 0.03977120384426934,
+          "brier": 0.12784596595964762
+        },
+        "isotonic": {
+          "ece": 0.03982858882666326,
+          "brier": 0.12784606685966632
+        }
+      },
+      "anthropic/claude-opus-5.5": {
+        "n": 200,
+        "positive_rate": 0.835,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.34489999999999993,
+          "brier": 0.34493101000000004
+        },
+        "platt": {
+          "ece": 0.04911474304281864,
+          "brier": 0.12574602591168982
+        },
+        "isotonic": {
+          "ece": 0.0358229020658647,
+          "brier": 0.12574659807768662
+        }
+      },
+      "anthropic/claude-sonnet-5.5": {
+        "n": 200,
+        "positive_rate": 0.835,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.4999,
+          "brier": 0.49990001000000006
+        },
+        "platt": {
+          "ece": 0.04962098879368964,
+          "brier": 0.13322992030009295
+        },
+        "isotonic": {
+          "ece": 0.049671673600624695,
+          "brier": 0.133230662325843
+        }
+      },
+      "cloudflare/clef": {
+        "n": 200,
+        "positive_rate": 0.835,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.2637175,
+          "brier": 0.23289674125
+        },
+        "platt": {
+          "ece": 0.056942664844674896,
+          "brier": 0.13706077919523374
+        },
+        "isotonic": {
+          "ece": 0.07238762434378335,
+          "brier": 0.148637983627045
+        }
+      },
+      "cloudflare/clef-flash": {
+        "n": 200,
+        "positive_rate": 0.835,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.1437045,
+          "brier": 0.18593214714999998
+        },
+        "platt": {
+          "ece": 0.03900924342522892,
+          "brier": 0.13965810960128602
+        },
+        "isotonic": {
+          "ece": 0.0770717763604632,
+          "brier": 0.14105495430011106
+        }
+      },
+      "meta-llama/llama-3.3-70b-instruct": {
+        "n": 200,
+        "positive_rate": 0.835,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.5623161574829505,
+          "brier": 0.5459320876749963
+        },
+        "platt": {
+          "ece": 0.06908564954363493,
+          "brier": 0.1339448570357032
+        },
+        "isotonic": {
+          "ece": 0.07914479876593312,
+          "brier": 0.13447282631442778
+        }
+      },
+      "openai/gpt-5.4-nano": {
+        "n": 200,
+        "positive_rate": 0.835,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.46989999999999993,
+          "brier": 0.46990601000000004
+        },
+        "platt": {
+          "ece": 0.07045100037078293,
+          "brier": 0.1360181819323282
+        },
+        "isotonic": {
+          "ece": 0.07045263311485388,
+          "brier": 0.1360176925906568
+        }
+      },
+      "openai/gpt-oss-120b": {
+        "n": 200,
+        "positive_rate": 0.835,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.3249,
+          "brier": 0.32493500999999997
+        },
+        "platt": {
+          "ece": 0.061674168343172464,
+          "brier": 0.13201898084198344
+        },
+        "isotonic": {
+          "ece": 0.06168715771845083,
+          "brier": 0.13202229911952545
+        }
+      },
+      "qwen/qwen3-14b": {
+        "n": 200,
+        "positive_rate": 0.835,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.4268939150675635,
+          "brier": 0.4189602896481699
+        },
+        "platt": {
+          "ece": 0.05939634869703504,
+          "brier": 0.13987785136945752
+        },
+        "isotonic": {
+          "ece": 0.07500089427166351,
+          "brier": 0.1382344834339845
+        }
+      },
+      "qwen/qwen3-30b-a3b-instruct-2507": {
+        "n": 200,
+        "positive_rate": 0.835,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.3599,
+          "brier": 0.35992801
+        },
+        "platt": {
+          "ece": 0.05407521941762363,
+          "brier": 0.13883297282391113
+        },
+        "isotonic": {
+          "ece": 0.054090521943856315,
+          "brier": 0.13883431947096347
+        }
+      },
+      "typesafe/jev-1.14": {
+        "n": 200,
+        "positive_rate": 0.835,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.2708,
+          "brier": 0.241836
+        },
+        "platt": {
+          "ece": 0.05031473743336195,
+          "brier": 0.13790698795417236
+        },
+        "isotonic": {
+          "ece": 0.10065436449736828,
+          "brier": 0.1386049296451565
+        }
+      }
+    },
+    "a4_abstention": {
+      "anthropic/claude-haiku-5.5": {
+        "n": 150,
+        "positive_rate": 0.47333333333333333,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.28656666666666664,
+          "brier": 0.2866093433333334
+        },
+        "platt": {
+          "ece": 0.08546490059107735,
+          "brier": 0.20279043527555726
+        },
+        "isotonic": {
+          "ece": 0.08552188210707484,
+          "brier": 0.20279352245265173
+        }
+      },
+      "anthropic/claude-opus-5.5": {
+        "n": 150,
+        "positive_rate": 0.47333333333333333,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.09989999999999993,
+          "brier": 0.09998001000000002
+        },
+        "platt": {
+          "ece": 0.0012691982843632257,
+          "brier": 0.0865544157939552
+        },
+        "isotonic": {
+          "ece": 0.0015807764309744565,
+          "brier": 0.0865555282067325
+        }
+      },
+      "anthropic/claude-sonnet-5.5": {
+        "n": 150,
+        "positive_rate": 0.47333333333333333,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.1465666666666665,
+          "brier": 0.14663734333333336
+        },
+        "platt": {
+          "ece": 0.000671683094818299,
+          "brier": 0.1192762613901402
+        },
+        "isotonic": {
+          "ece": 0.0008830337919706883,
+          "brier": 0.11927735025011856
+        }
+      },
+      "cloudflare/clef": {
+        "n": 150,
+        "positive_rate": 0.47333333333333333,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.12296200000000002,
+          "brier": 0.13230702020000001
+        },
+        "platt": {
+          "ece": 0.08497885078712061,
+          "brier": 0.11039795771906645
+        },
+        "isotonic": {
+          "ece": 0.09746912642290913,
+          "brier": 0.11678971259078248
+        }
+      },
+      "cloudflare/clef-flash": {
+        "n": 150,
+        "positive_rate": 0.47333333333333333,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.15269866666666665,
+          "brier": 0.1500951348
+        },
+        "platt": {
+          "ece": 0.11227486896807543,
+          "brier": 0.1302004359801618
+        },
+        "isotonic": {
+          "ece": 0.10492029453448944,
+          "brier": 0.1350169642524616
+        }
+      },
+      "meta-llama/llama-3.3-70b-instruct": {
+        "n": 150,
+        "positive_rate": 0.47333333333333333,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.18259126005874898,
+          "brier": 0.17733395021620016
+        },
+        "platt": {
+          "ece": 0.07528466974466028,
+          "brier": 0.1411256917256188
+        },
+        "isotonic": {
+          "ece": 0.06537985430526481,
+          "brier": 0.14556970015224507
+        }
+      },
+      "openai/gpt-5.4-nano": {
+        "n": 150,
+        "positive_rate": 0.47333333333333333,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.31989999999999996,
+          "brier": 0.31993601000000005
+        },
+        "platt": {
+          "ece": 0.08623514609807982,
+          "brier": 0.22190835128144565
+        },
+        "isotonic": {
+          "ece": 0.07051075067922667,
+          "brier": 0.2219111497883612
+        }
+      },
+      "openai/gpt-oss-120b": {
+        "n": 150,
+        "positive_rate": 0.47333333333333333,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.1865666666666666,
+          "brier": 0.18662934333333336
+        },
+        "platt": {
+          "ece": 0.025363537995308657,
+          "brier": 0.1496510695261514
+        },
+        "isotonic": {
+          "ece": 0.025500714540410144,
+          "brier": 0.14965312493178326
+        }
+      },
+      "qwen/qwen3-14b": {
+        "n": 150,
+        "positive_rate": 0.47333333333333333,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.2561528379901297,
+          "brier": 0.24817230463220208
+        },
+        "platt": {
+          "ece": 0.0675662837550687,
+          "brier": 0.1767526106380681
+        },
+        "isotonic": {
+          "ece": 0.08233963622883148,
+          "brier": 0.1757071411495687
+        }
+      },
+      "qwen/qwen3-30b-a3b-instruct-2507": {
+        "n": 150,
+        "positive_rate": 0.47333333333333333,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.28656666666666664,
+          "brier": 0.2866093433333334
+        },
+        "platt": {
+          "ece": 0.01661627530341247,
+          "brier": 0.19325353852859137
+        },
+        "isotonic": {
+          "ece": 0.01672263760804579,
+          "brier": 0.19325489956629183
+        }
+      },
+      "typesafe/jev-1.14": {
+        "n": 150,
+        "positive_rate": 0.47333333333333333,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.13146666666666668,
+          "brier": 0.14732266666666666
+        },
+        "platt": {
+          "ece": 0.08278243678023764,
+          "brier": 0.13918114853122104
+        },
+        "isotonic": {
+          "ece": 0.10939758380366418,
+          "brier": 0.1470281515887287
+        }
+      }
+    },
+    "a5_groundedness": {
+      "anthropic/claude-haiku-5.5": {
+        "n": 355,
+        "positive_rate": 0.9154929577464789,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.26750563380281694,
+          "brier": 0.2675521226760563
+        },
+        "platt": {
+          "ece": 0.0006828734466245043,
+          "brier": 0.06652853623695495
+        },
+        "isotonic": {
+          "ece": 0.0006018923661902147,
+          "brier": 0.06652739032575901
+        }
+      },
+      "anthropic/claude-opus-5.5": {
+        "n": 354,
+        "positive_rate": 0.9152542372881356,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.17786610169491526,
+          "brier": 0.17793051847457628
+        },
+        "platt": {
+          "ece": 0.02945273622548306,
+          "brier": 0.061436640330825396
+        },
+        "isotonic": {
+          "ece": 0.029394955283679903,
+          "brier": 0.06143629277856983
+        }
+      },
+      "anthropic/claude-sonnet-5.5": {
+        "n": 354,
+        "positive_rate": 0.9152542372881356,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.21176440677966105,
+          "brier": 0.2118220438983051
+        },
+        "platt": {
+          "ece": 0.014366588578822245,
+          "brier": 0.06343743036770884
+        },
+        "isotonic": {
+          "ece": 0.01434750570292766,
+          "brier": 0.06343666091200487
+        }
+      },
+      "meta-llama/llama-3.3-70b-instruct": {
+        "n": 355,
+        "positive_rate": 0.9154929577464789,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.13036422874073986,
+          "brier": 0.12705538582638898
+        },
+        "platt": {
+          "ece": 0.019795190783521474,
+          "brier": 0.056971902176637626
+        },
+        "isotonic": {
+          "ece": 0.016912464929076908,
+          "brier": 0.05376560290502775
+        }
+      },
+      "openai/gpt-5.4-nano": {
+        "n": 355,
+        "positive_rate": 0.9154929577464789,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.21680140845070422,
+          "brier": 0.21685803816901408
+        },
+        "platt": {
+          "ece": 0.008079329346242309,
+          "brier": 0.06430119351469492
+        },
+        "isotonic": {
+          "ece": 0.008104366477362223,
+          "brier": 0.06430066525683342
+        }
+      },
+      "openai/gpt-oss-120b": {
+        "n": 355,
+        "positive_rate": 0.9154929577464789,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.11539295774647892,
+          "brier": 0.11546986915492961
+        },
+        "platt": {
+          "ece": 0.00573858913117337,
+          "brier": 0.05320460587534023
+        },
+        "isotonic": {
+          "ece": 0.005702555377599287,
+          "brier": 0.05320402922285583
+        }
+      },
+      "qwen/qwen3-14b": {
+        "n": 355,
+        "positive_rate": 0.9154929577464789,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.10699060925540041,
+          "brier": 0.10274206079482494
+        },
+        "platt": {
+          "ece": 0.022601456735467443,
+          "brier": 0.05778356131883155
+        },
+        "isotonic": {
+          "ece": 0.022274294615512277,
+          "brier": 0.051498038358656566
+        }
+      },
+      "qwen/qwen3-30b-a3b-instruct-2507": {
+        "n": 355,
+        "positive_rate": 0.9154929577464789,
+        "binary_output": true,
+        "logged": {
+          "ece": 0.06468873239436632,
+          "brier": 0.06477578464788734
+        },
+        "platt": {
+          "ece": 0.00731406483547506,
+          "brier": 0.05608206345694573
+        },
+        "isotonic": {
+          "ece": 0.007308342050625814,
+          "brier": 0.056083316462090756
+        }
+      },
+      "typesafe/jev-1.14": {
+        "n": 355,
+        "positive_rate": 0.9154929577464789,
+        "binary_output": false,
+        "logged": {
+          "ece": 0.20478873239436624,
+          "brier": 0.16877239436619718
+        },
+        "platt": {
+          "ece": 0.021637290906422624,
+          "brier": 0.07487559968422312
+        },
+        "isotonic": {
+          "ece": 0.043197269837775616,
+          "brier": 0.07785250484898439
+        }
+      }
+    }
+  }
+}

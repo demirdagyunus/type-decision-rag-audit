@@ -1,0 +1,392 @@
+{
+  "block_b": {
+    "a1_rerank": {
+      "typesafe/jev-1.14": {
+        "quality": 0.9369631918541012,
+        "ci95": [
+          0.9023961432641485,
+          0.9700792607770017
+        ],
+        "units": 100,
+        "invalid_after_retry": 0.0,
+        "invalid_first_try": 0.0,
+        "cost_per_1k": 0.032408124,
+        "vs_jev": null
+      },
+      "cloudflare/clef-flash": {
+        "quality": 0.9470647532613772,
+        "ci95": [
+          0.9108029769456616,
+          0.979982987681899
+        ],
+        "units": 100,
+        "invalid_after_retry": 0.0,
+        "invalid_first_try": 0.0,
+        "cost_per_1k": 0.02235825,
+        "vs_jev": {
+          "model": "cloudflare/clef-flash",
+          "units": 100,
+          "model_quality": 0.9470647532613772,
+          "jev_quality": 0.9369631918541012,
+          "diff": 0.010101561407276027,
+          "low95": -0.0076704632886088284,
+          "high95": 0.031148010463844664,
+          "low90": -0.004648345206625232,
+          "high90": 0.02828250157469149,
+          "mdd": 0.027800709147268267,
+          "verdict": "equivalent (\u00b10.05)",
+          "p_value": 0.31451719462241406,
+          "p_holm": 1.0
+        }
+      },
+      "cloudflare/clef": {
+        "quality": 0.9384115351183908,
+        "ci95": [
+          0.9045844332981502,
+          0.9703875901817531
+        ],
+        "units": 100,
+        "invalid_after_retry": 0.0,
+        "invalid_first_try": 0.0,
+        "cost_per_1k": 0.14121,
+        "vs_jev": {
+          "model": "cloudflare/clef",
+          "units": 100,
+          "model_quality": 0.9384115351183908,
+          "jev_quality": 0.9369631918541012,
+          "diff": 0.0014483432642896643,
+          "low95": -0.020223061322361995,
+          "high95": 0.022390890291958402,
+          "low90": -0.016743141067395512,
+          "high90": 0.017708527945137695,
+          "mdd": 0.030216051825641757,
+          "verdict": "equivalent (\u00b10.05)",
+          "p_value": 0.9510672713511084,
+          "p_holm": 1.0
+        }
+      }
+    },
+    "a2_filter": {
+      "typesafe/jev-1.14": {
+        "quality": 0.7075471698113207,
+        "ci95": [
+          0.6604204409880252,
+          0.7593099224173131
+        ],
+        "units": 100,
+        "invalid_after_retry": 0.0,
+        "invalid_first_try": 0.0,
+        "cost_per_1k": 0.02184399,
+        "vs_jev": null
+      },
+      "cloudflare/clef-flash": {
+        "quality": 0.40404040404040403,
+        "ci95": [
+          0.3398602033405955,
+          0.47021790215765863
+        ],
+        "units": 100,
+        "invalid_after_retry": 0.0,
+        "invalid_first_try": 0.0,
+        "cost_per_1k": 0.012825114,
+        "vs_jev": {
+          "model": "cloudflare/clef-flash",
+          "units": 100,
+          "model_quality": 0.40404040404040403,
+          "jev_quality": 0.7075471698113207,
+          "diff": -0.3035067657709167,
+          "low95": -0.37666945587177497,
+          "high95": -0.23080436156214484,
+          "low90": -0.36500359953858175,
+          "high90": -0.2431000439432471,
+          "mdd": 0.1070735449324805,
+          "verdict": "Jev better",
+          "p_value": 1.5457498791089579e-15,
+          "p_holm": 8.501624335099268e-14
+        }
+      },
+      "cloudflare/clef": {
+        "quality": 0.5660964230171073,
+        "ci95": [
+          0.5224628940999215,
+          0.6187309550353028
+        ],
+        "units": 100,
+        "invalid_after_retry": 0.0,
+        "invalid_first_try": 0.0,
+        "cost_per_1k": 0.08100072,
+        "vs_jev": {
+          "model": "cloudflare/clef",
+          "units": 100,
+          "model_quality": 0.5660964230171073,
+          "jev_quality": 0.7075471698113207,
+          "diff": -0.14145074679421343,
+          "low95": -0.20272285018694022,
+          "high95": -0.08442204714483208,
+          "low90": -0.19155700963904945,
+          "high90": -0.09185939628372083,
+          "mdd": 0.08454734931215872,
+          "verdict": "Jev better",
+          "p_value": 2.7550236543233116e-06,
+          "p_holm": 0.0001184660171359024
+        }
+      }
+    }
+  },
+  "block_c": {
+    "original": {
+      "P3_vs_P3o": {
+        "jev": {
+          "queries": 125,
+          "em": 0.67,
+          "api_per_1k": 3.789899952,
+          "decision_per_1k": 0.139979952,
+          "all_gold_kept": 0.92,
+          "context_tokens": 1149.304,
+          "decision_invalid_rate": 0.0,
+          "providers": [
+            "TypeSafe"
+          ]
+        },
+        "open": {
+          "queries": 125,
+          "em": 0.6,
+          "api_per_1k": 3.863289776,
+          "decision_per_1k": 0.128521776,
+          "all_gold_kept": 0.84,
+          "context_tokens": 1171.928,
+          "decision_invalid_rate": 0.0,
+          "providers": [
+            "Cloudflare"
+          ]
+        },
+        "em_open_minus_jev": {
+          "n": 100,
+          "delta": -0.07,
+          "ci95": [
+            -0.15,
+            0.0
+          ]
+        }
+      },
+      "P4_vs_P4o": {
+        "jev": {
+          "queries": 125,
+          "em": 0.64,
+          "api_per_1k": 1.627324816,
+          "decision_per_1k": 0.314556816,
+          "all_gold_kept": 0.74,
+          "context_tokens": 333.848,
+          "decision_invalid_rate": 0.0,
+          "providers": [
+            "TypeSafe"
+          ]
+        },
+        "open": {
+          "queries": 125,
+          "em": 0.33,
+          "api_per_1k": 1.21887848,
+          "decision_per_1k": 0.23195048,
+          "all_gold_kept": 0.15,
+          "context_tokens": 198.6,
+          "decision_invalid_rate": 0.0,
+          "providers": [
+            "Cloudflare"
+          ]
+        },
+        "em_open_minus_jev": {
+          "n": 100,
+          "delta": -0.31,
+          "ci95": [
+            -0.41,
+            -0.21
+          ]
+        }
+      }
+    },
+    "hotpotqa": {
+      "P3_vs_P3o": {
+        "jev": {
+          "queries": 375,
+          "em": 0.6333333333333333,
+          "api_per_1k": 4.531156469333333,
+          "decision_per_1k": 0.140031136,
+          "all_gold_kept": 1.0,
+          "context_tokens": 1383.2213333333334,
+          "decision_invalid_rate": 0.0,
+          "providers": [
+            "TypeSafe"
+          ]
+        },
+        "open": {
+          "queries": 375,
+          "em": 0.6333333333333333,
+          "api_per_1k": 4.5235634613333335,
+          "decision_per_1k": 0.12851812799999998,
+          "all_gold_kept": 1.0,
+          "context_tokens": 1383.2213333333334,
+          "decision_invalid_rate": 0.0,
+          "providers": [
+            "Cloudflare"
+          ]
+        },
+        "em_open_minus_jev": {
+          "n": 300,
+          "delta": 0.0,
+          "ci95": [
+            -0.03,
+            0.03
+          ]
+        }
+      },
+      "P4_vs_P4o": {
+        "jev": {
+          "queries": 375,
+          "em": 0.6433333333333333,
+          "api_per_1k": 2.9304322506666667,
+          "decision_per_1k": 0.40374958399999994,
+          "all_gold_kept": 0.96,
+          "context_tokens": 741.2266666666667,
+          "decision_invalid_rate": 0.0,
+          "providers": [
+            "TypeSafe"
+          ]
+        },
+        "open": {
+          "queries": 375,
+          "em": 0.3433333333333333,
+          "api_per_1k": 1.0232510826666668,
+          "decision_per_1k": 0.29200841600000005,
+          "all_gold_kept": 0.13333333333333333,
+          "context_tokens": 126.82666666666667,
+          "decision_invalid_rate": 0.0,
+          "providers": [
+            "Cloudflare"
+          ]
+        },
+        "em_open_minus_jev": {
+          "n": 300,
+          "delta": -0.3,
+          "ci95": [
+            -0.3566666666666667,
+            -0.24666666666666667
+          ]
+        }
+      }
+    },
+    "2wiki": {
+      "P3_vs_P3o": {
+        "jev": {
+          "queries": 375,
+          "em": 0.5766666666666667,
+          "api_per_1k": 3.194632048,
+          "decision_per_1k": 0.118824048,
+          "all_gold_kept": 1.0,
+          "context_tokens": 878.9493333333334,
+          "decision_invalid_rate": 0.0,
+          "providers": [
+            "TypeSafe"
+          ]
+        },
+        "open": {
+          "queries": 375,
+          "em": 0.6,
+          "api_per_1k": 3.179830976,
+          "decision_per_1k": 0.10967630933333333,
+          "all_gold_kept": 1.0,
+          "context_tokens": 878.9493333333334,
+          "decision_invalid_rate": 0.0,
+          "providers": [
+            "Cloudflare"
+          ]
+        },
+        "em_open_minus_jev": {
+          "n": 300,
+          "delta": 0.023333333333333334,
+          "ci95": [
+            -0.013333333333333334,
+            0.06008333333333288
+          ]
+        }
+      },
+      "P4_vs_P4o": {
+        "jev": {
+          "queries": 375,
+          "em": 0.54,
+          "api_per_1k": 2.3773019466666665,
+          "decision_per_1k": 0.36117928,
+          "all_gold_kept": 0.92,
+          "context_tokens": 531.496,
+          "decision_invalid_rate": 0.0,
+          "providers": [
+            "TypeSafe"
+          ]
+        },
+        "open": {
+          "queries": 375,
+          "em": 0.04,
+          "api_per_1k": 0.8410108426666666,
+          "decision_per_1k": 0.2552188426666666,
+          "all_gold_kept": 0.02666666666666667,
+          "context_tokens": 63.970666666666666,
+          "decision_invalid_rate": 0.0,
+          "providers": [
+            "Cloudflare"
+          ]
+        },
+        "em_open_minus_jev": {
+          "n": 300,
+          "delta": -0.5,
+          "ci95": [
+            -0.55675,
+            -0.44
+          ]
+        }
+      }
+    }
+  },
+  "filter_separation": {
+    "original/P4": {
+      "passages": 800,
+      "auroc": 0.9044739036614827,
+      "median_p_gold": 0.7,
+      "median_p_other": 0.07,
+      "gold_at_or_above_0_5": 0.743455497382199
+    },
+    "original/P4o": {
+      "passages": 800,
+      "auroc": 0.7899138904573687,
+      "median_p_gold": 0.30074999999999996,
+      "median_p_other": 0.16485,
+      "gold_at_or_above_0_5": 0.2608695652173913
+    },
+    "hotpotqa/P4": {
+      "passages": 3000,
+      "auroc": 0.8846798611111111,
+      "median_p_gold": 0.91,
+      "median_p_other": 0.54,
+      "gold_at_or_above_0_5": 0.98
+    },
+    "hotpotqa/P4o": {
+      "passages": 3000,
+      "auroc": 0.8289340277777779,
+      "median_p_gold": 0.3759,
+      "median_p_other": 0.13965,
+      "gold_at_or_above_0_5": 0.41833333333333333
+    },
+    "2wiki/P4": {
+      "passages": 3000,
+      "auroc": 0.9211586506547583,
+      "median_p_gold": 0.9,
+      "median_p_other": 0.41,
+      "gold_at_or_above_0_5": 0.9657534246575342
+    },
+    "2wiki/P4o": {
+      "passages": 3000,
+      "auroc": 0.8192658861867117,
+      "median_p_gold": 0.21695,
+      "median_p_other": 0.10935,
+      "gold_at_or_above_0_5": 0.1136986301369863
+    }
+  }
+}

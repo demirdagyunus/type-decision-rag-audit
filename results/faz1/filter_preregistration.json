@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "objective": "highest filter threshold at which at least min_all_gold_kept of the answerable dev questions keep every gold passage that reached the filter",
+  "min_all_gold_kept": 0.95,
+  "grid": {
+    "start": 0.05,
+    "stop": 0.95,
+    "step": 0.05
+  },
+  "ties": "not possible: gold retention does not rise with the threshold",
+  "if_none_qualifies": "lowest grid threshold, flagged infeasible",
+  "kept_when": "valid answer and P(true) >= threshold (stages.filter_passages)",
+  "dev_scores": "Jev filter rows of runs/cx_abstaindev-<setting>-dev-* (logged by `c abstain-dev`)",
+  "settings": [
+    "original",
+    "hotpotqa",
+    "2wiki"
+  ],
+  "written_utc": "2026-12-15T19:37:47+00:00"
+}

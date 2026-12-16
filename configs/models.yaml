@@ -1,0 +1,30 @@
+# Model pool for Block A.
+# LLM ids, providers and quantizations are placeholders to be pinned during F0
+# (verify against https://openrouter.ai/api/v1/models and the endpoint list) and
+# must not change once a block has been run.
+#
+# prob_method: m1 = token logprobs (preferred), m2 = self-consistency k=10 (no logprobs).
+
+jev:
+  primary: typesafe/jev-1.14
+  regression: typesafe/jev-1.13
+  router: typesafe/jev-router
+
+llms:
+  cheap:
+    - id: qwen/qwen3-8b
+      provider: null          # pin a single provider before the run
+      quantization: null
+      prob_method: m1
+  mid:
+    - id: qwen/qwen3-30b-a3b-instruct-2507
+      provider: null
+      quantization: bf16
+      prob_method: m1
+  frontier:                    # small subsets only (A6 judge); pinned in model_capabilities.json
+    - id: anthropic/claude-sonnet-5.5
+      provider: null
+      quantization: null
+      prob_method: m2
+
+closed_book_model: qwen/qwen3-30b-a3b-instruct-2507   # derives the A3a "needs retrieval" label

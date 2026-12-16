@@ -1,0 +1,685 @@
+{
+  "rule": {
+    "version": 1,
+    "objective": "highest filter threshold at which at least min_all_gold_kept of the answerable dev questions keep every gold passage that reached the filter",
+    "min_all_gold_kept": 0.95,
+    "grid": {
+      "start": 0.05,
+      "stop": 0.95,
+      "step": 0.05
+    },
+    "ties": "not possible: gold retention does not rise with the threshold",
+    "if_none_qualifies": "lowest grid threshold, flagged infeasible",
+    "kept_when": "valid answer and P(true) >= threshold (stages.filter_passages)",
+    "dev_scores": "Jev filter rows of runs/cx_abstaindev-<setting>-dev-* (logged by `c abstain-dev`)",
+    "settings": [
+      "original",
+      "hotpotqa",
+      "2wiki"
+    ],
+    "written_utc": "2026-12-15T19:37:47+00:00"
+  },
+  "rule_sha256_16": "1792e98039e9a8e5",
+  "settings": {
+    "original": {
+      "run_id": "cx_abstaindev-original-dev-20261127-214739",
+      "dev_answerable": 200,
+      "dev_removed": 75,
+      "invalid": 0,
+      "old_threshold": 0.3,
+      "old_point": {
+        "threshold": 0.3,
+        "questions": 199,
+        "questions_with_gold_in_pool": 200,
+        "all_gold_kept": 0.7889447236180904,
+        "all_gold_kept_of_pool": 0.6,
+        "gold_recall": 0.8774373259052924,
+        "passages_kept": 0.355,
+        "tokens_kept": 0.34724953488147914
+      },
+      "chosen": {
+        "threshold": 0.1,
+        "questions": 199,
+        "questions_with_gold_in_pool": 200,
+        "all_gold_kept": 0.9597989949748744,
+        "all_gold_kept_of_pool": 0.765,
+        "gold_recall": 0.9777158774373259,
+        "passages_kept": 0.565625,
+        "tokens_kept": 0.5579361751351977,
+        "feasible": true
+      },
+      "sweep": [
+        {
+          "threshold": 0.05,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.9899497487437185,
+          "all_gold_kept_of_pool": 0.795,
+          "gold_recall": 0.9944289693593314,
+          "passages_kept": 0.735625,
+          "tokens_kept": 0.7263042598108679
+        },
+        {
+          "threshold": 0.1,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.9597989949748744,
+          "all_gold_kept_of_pool": 0.765,
+          "gold_recall": 0.9777158774373259,
+          "passages_kept": 0.565625,
+          "tokens_kept": 0.5579361751351977
+        },
+        {
+          "threshold": 0.15,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.9095477386934674,
+          "all_gold_kept_of_pool": 0.715,
+          "gold_recall": 0.9498607242339833,
+          "passages_kept": 0.485,
+          "tokens_kept": 0.4766524962163934
+        },
+        {
+          "threshold": 0.2,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.8592964824120602,
+          "all_gold_kept_of_pool": 0.665,
+          "gold_recall": 0.9192200557103064,
+          "passages_kept": 0.433125,
+          "tokens_kept": 0.4252111107897857
+        },
+        {
+          "threshold": 0.25,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.8140703517587939,
+          "all_gold_kept_of_pool": 0.625,
+          "gold_recall": 0.8941504178272981,
+          "passages_kept": 0.39625,
+          "tokens_kept": 0.38822334364787875
+        },
+        {
+          "threshold": 0.3,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.7889447236180904,
+          "all_gold_kept_of_pool": 0.6,
+          "gold_recall": 0.8774373259052924,
+          "passages_kept": 0.355,
+          "tokens_kept": 0.34724953488147914
+        },
+        {
+          "threshold": 0.35,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.7437185929648241,
+          "all_gold_kept_of_pool": 0.56,
+          "gold_recall": 0.8495821727019499,
+          "passages_kept": 0.321875,
+          "tokens_kept": 0.31445867915979836
+        },
+        {
+          "threshold": 0.4,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.6733668341708543,
+          "all_gold_kept_of_pool": 0.5,
+          "gold_recall": 0.807799442896936,
+          "passages_kept": 0.295625,
+          "tokens_kept": 0.2885385638682437
+        },
+        {
+          "threshold": 0.45,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.6130653266331658,
+          "all_gold_kept_of_pool": 0.44,
+          "gold_recall": 0.766016713091922,
+          "passages_kept": 0.270625,
+          "tokens_kept": 0.26338601463315886
+        },
+        {
+          "threshold": 0.5,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.592964824120603,
+          "all_gold_kept_of_pool": 0.42,
+          "gold_recall": 0.7465181058495822,
+          "passages_kept": 0.255,
+          "tokens_kept": 0.2481262712436257
+        },
+        {
+          "threshold": 0.55,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.507537688442211,
+          "all_gold_kept_of_pool": 0.35,
+          "gold_recall": 0.6908077994428969,
+          "passages_kept": 0.224375,
+          "tokens_kept": 0.21773330634199947
+        },
+        {
+          "threshold": 0.6,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.4472361809045226,
+          "all_gold_kept_of_pool": 0.305,
+          "gold_recall": 0.6518105849582173,
+          "passages_kept": 0.199375,
+          "tokens_kept": 0.1929036891369521
+        },
+        {
+          "threshold": 0.65,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.35175879396984927,
+          "all_gold_kept_of_pool": 0.245,
+          "gold_recall": 0.5793871866295265,
+          "passages_kept": 0.174375,
+          "tokens_kept": 0.1683463952109662
+        },
+        {
+          "threshold": 0.7,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.2562814070351759,
+          "all_gold_kept_of_pool": 0.17,
+          "gold_recall": 0.479108635097493,
+          "passages_kept": 0.14375,
+          "tokens_kept": 0.13813297087827872
+        },
+        {
+          "threshold": 0.75,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.20603015075376885,
+          "all_gold_kept_of_pool": 0.135,
+          "gold_recall": 0.4206128133704735,
+          "passages_kept": 0.121875,
+          "tokens_kept": 0.11695682350559589
+        },
+        {
+          "threshold": 0.8,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.11055276381909548,
+          "all_gold_kept_of_pool": 0.07,
+          "gold_recall": 0.3008356545961003,
+          "passages_kept": 0.085,
+          "tokens_kept": 0.08274169293501836
+        },
+        {
+          "threshold": 0.85,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.07035175879396985,
+          "all_gold_kept_of_pool": 0.05,
+          "gold_recall": 0.22841225626740946,
+          "passages_kept": 0.06,
+          "tokens_kept": 0.0583916538939819
+        },
+        {
+          "threshold": 0.9,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.035175879396984924,
+          "all_gold_kept_of_pool": 0.02,
+          "gold_recall": 0.14484679665738162,
+          "passages_kept": 0.038125,
+          "tokens_kept": 0.03748541985983786
+        },
+        {
+          "threshold": 0.95,
+          "questions": 199,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.02512562814070352,
+          "all_gold_kept_of_pool": 0.015,
+          "gold_recall": 0.09192200557103064,
+          "passages_kept": 0.0225,
+          "tokens_kept": 0.022281105102326074
+        }
+      ]
+    },
+    "hotpotqa": {
+      "run_id": "cx_abstaindev-hotpotqa-dev-20261127-214955",
+      "dev_answerable": 200,
+      "dev_removed": 75,
+      "invalid": 0,
+      "old_threshold": 0.5,
+      "old_point": {
+        "threshold": 0.5,
+        "questions": 200,
+        "questions_with_gold_in_pool": 200,
+        "all_gold_kept": 0.97,
+        "all_gold_kept_of_pool": 0.97,
+        "gold_recall": 0.985,
+        "passages_kept": 0.632,
+        "tokens_kept": 0.6226063060457043
+      },
+      "chosen": {
+        "threshold": 0.55,
+        "questions": 200,
+        "questions_with_gold_in_pool": 200,
+        "all_gold_kept": 0.965,
+        "all_gold_kept_of_pool": 0.965,
+        "gold_recall": 0.9825,
+        "passages_kept": 0.59,
+        "tokens_kept": 0.579756558013489,
+        "feasible": true
+      },
+      "sweep": [
+        {
+          "threshold": 0.05,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 1.0,
+          "all_gold_kept_of_pool": 1.0,
+          "gold_recall": 1.0,
+          "passages_kept": 1.0,
+          "tokens_kept": 1.0
+        },
+        {
+          "threshold": 0.1,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 1.0,
+          "all_gold_kept_of_pool": 1.0,
+          "gold_recall": 1.0,
+          "passages_kept": 0.996,
+          "tokens_kept": 0.9959129455110151
+        },
+        {
+          "threshold": 0.15,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 1.0,
+          "all_gold_kept_of_pool": 1.0,
+          "gold_recall": 1.0,
+          "passages_kept": 0.978,
+          "tokens_kept": 0.9768372333784998
+        },
+        {
+          "threshold": 0.2,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 1.0,
+          "all_gold_kept_of_pool": 1.0,
+          "gold_recall": 1.0,
+          "passages_kept": 0.937,
+          "tokens_kept": 0.9343741911910236
+        },
+        {
+          "threshold": 0.25,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 1.0,
+          "all_gold_kept_of_pool": 1.0,
+          "gold_recall": 1.0,
+          "passages_kept": 0.885,
+          "tokens_kept": 0.8800557221807773
+        },
+        {
+          "threshold": 0.3,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 1.0,
+          "all_gold_kept_of_pool": 1.0,
+          "gold_recall": 1.0,
+          "passages_kept": 0.829,
+          "tokens_kept": 0.8222188389689874
+        },
+        {
+          "threshold": 0.35,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.995,
+          "all_gold_kept_of_pool": 0.995,
+          "gold_recall": 0.9975,
+          "passages_kept": 0.77,
+          "tokens_kept": 0.7623479439124279
+        },
+        {
+          "threshold": 0.4,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.985,
+          "all_gold_kept_of_pool": 0.985,
+          "gold_recall": 0.9925,
+          "passages_kept": 0.717,
+          "tokens_kept": 0.7087229572339875
+        },
+        {
+          "threshold": 0.45,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.985,
+          "all_gold_kept_of_pool": 0.985,
+          "gold_recall": 0.9925,
+          "passages_kept": 0.6725,
+          "tokens_kept": 0.663235540398581
+        },
+        {
+          "threshold": 0.5,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.97,
+          "all_gold_kept_of_pool": 0.97,
+          "gold_recall": 0.985,
+          "passages_kept": 0.632,
+          "tokens_kept": 0.6226063060457043
+        },
+        {
+          "threshold": 0.55,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.965,
+          "all_gold_kept_of_pool": 0.965,
+          "gold_recall": 0.9825,
+          "passages_kept": 0.59,
+          "tokens_kept": 0.579756558013489
+        },
+        {
+          "threshold": 0.6,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.94,
+          "all_gold_kept_of_pool": 0.94,
+          "gold_recall": 0.97,
+          "passages_kept": 0.5475,
+          "tokens_kept": 0.5358677283315317
+        },
+        {
+          "threshold": 0.65,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.9,
+          "all_gold_kept_of_pool": 0.9,
+          "gold_recall": 0.95,
+          "passages_kept": 0.5025,
+          "tokens_kept": 0.4913965561865323
+        },
+        {
+          "threshold": 0.7,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.855,
+          "all_gold_kept_of_pool": 0.855,
+          "gold_recall": 0.925,
+          "passages_kept": 0.4595,
+          "tokens_kept": 0.44856355525782926
+        },
+        {
+          "threshold": 0.75,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.82,
+          "all_gold_kept_of_pool": 0.82,
+          "gold_recall": 0.8975,
+          "passages_kept": 0.415,
+          "tokens_kept": 0.40421189653334955
+        },
+        {
+          "threshold": 0.8,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.73,
+          "all_gold_kept_of_pool": 0.73,
+          "gold_recall": 0.8475,
+          "passages_kept": 0.357,
+          "tokens_kept": 0.3465546640683282
+        },
+        {
+          "threshold": 0.85,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.595,
+          "all_gold_kept_of_pool": 0.595,
+          "gold_recall": 0.76,
+          "passages_kept": 0.2895,
+          "tokens_kept": 0.2813871169100072
+        },
+        {
+          "threshold": 0.9,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.345,
+          "all_gold_kept_of_pool": 0.345,
+          "gold_recall": 0.5775,
+          "passages_kept": 0.1705,
+          "tokens_kept": 0.16548041350121037
+        },
+        {
+          "threshold": 0.95,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.045,
+          "all_gold_kept_of_pool": 0.045,
+          "gold_recall": 0.2225,
+          "passages_kept": 0.05,
+          "tokens_kept": 0.04867088896670371
+        }
+      ]
+    },
+    "2wiki": {
+      "run_id": "cx_abstaindev-2wiki-dev-20261127-215301",
+      "dev_answerable": 200,
+      "dev_removed": 75,
+      "invalid": 0,
+      "old_threshold": 0.5,
+      "old_point": {
+        "threshold": 0.5,
+        "questions": 200,
+        "questions_with_gold_in_pool": 200,
+        "all_gold_kept": 0.915,
+        "all_gold_kept_of_pool": 0.915,
+        "gold_recall": 0.9661354581673307,
+        "passages_kept": 0.572,
+        "tokens_kept": 0.5860708522031962
+      },
+      "chosen": {
+        "threshold": 0.35,
+        "questions": 200,
+        "questions_with_gold_in_pool": 200,
+        "all_gold_kept": 0.955,
+        "all_gold_kept_of_pool": 0.955,
+        "gold_recall": 0.9820717131474104,
+        "passages_kept": 0.6995,
+        "tokens_kept": 0.7087203661199173,
+        "feasible": true
+      },
+      "sweep": [
+        {
+          "threshold": 0.05,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 1.0,
+          "all_gold_kept_of_pool": 1.0,
+          "gold_recall": 1.0,
+          "passages_kept": 0.9995,
+          "tokens_kept": 0.9995473701795953
+        },
+        {
+          "threshold": 0.1,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 1.0,
+          "all_gold_kept_of_pool": 1.0,
+          "gold_recall": 1.0,
+          "passages_kept": 0.979,
+          "tokens_kept": 0.9805830036679475
+        },
+        {
+          "threshold": 0.15,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.995,
+          "all_gold_kept_of_pool": 0.995,
+          "gold_recall": 0.99800796812749,
+          "passages_kept": 0.941,
+          "tokens_kept": 0.9447906833969621
+        },
+        {
+          "threshold": 0.2,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.985,
+          "all_gold_kept_of_pool": 0.985,
+          "gold_recall": 0.9940239043824701,
+          "passages_kept": 0.875,
+          "tokens_kept": 0.8806168274599814
+        },
+        {
+          "threshold": 0.25,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.98,
+          "all_gold_kept_of_pool": 0.98,
+          "gold_recall": 0.9920318725099602,
+          "passages_kept": 0.8065,
+          "tokens_kept": 0.8145830744427921
+        },
+        {
+          "threshold": 0.3,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.97,
+          "all_gold_kept_of_pool": 0.97,
+          "gold_recall": 0.9880478087649402,
+          "passages_kept": 0.7565,
+          "tokens_kept": 0.7653575240655046
+        },
+        {
+          "threshold": 0.35,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.955,
+          "all_gold_kept_of_pool": 0.955,
+          "gold_recall": 0.9820717131474104,
+          "passages_kept": 0.6995,
+          "tokens_kept": 0.7087203661199173
+        },
+        {
+          "threshold": 0.4,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.945,
+          "all_gold_kept_of_pool": 0.945,
+          "gold_recall": 0.9780876494023905,
+          "passages_kept": 0.6525,
+          "tokens_kept": 0.6633816714549415
+        },
+        {
+          "threshold": 0.45,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.925,
+          "all_gold_kept_of_pool": 0.925,
+          "gold_recall": 0.9701195219123506,
+          "passages_kept": 0.608,
+          "tokens_kept": 0.6201275428537569
+        },
+        {
+          "threshold": 0.5,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.915,
+          "all_gold_kept_of_pool": 0.915,
+          "gold_recall": 0.9661354581673307,
+          "passages_kept": 0.572,
+          "tokens_kept": 0.5860708522031962
+        },
+        {
+          "threshold": 0.55,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.885,
+          "all_gold_kept_of_pool": 0.885,
+          "gold_recall": 0.954183266932271,
+          "passages_kept": 0.537,
+          "tokens_kept": 0.551009323351337
+        },
+        {
+          "threshold": 0.6,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.845,
+          "all_gold_kept_of_pool": 0.845,
+          "gold_recall": 0.9362549800796812,
+          "passages_kept": 0.502,
+          "tokens_kept": 0.5166514281293797
+        },
+        {
+          "threshold": 0.65,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.8,
+          "all_gold_kept_of_pool": 0.8,
+          "gold_recall": 0.9163346613545816,
+          "passages_kept": 0.4605,
+          "tokens_kept": 0.4764718904537079
+        },
+        {
+          "threshold": 0.7,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.75,
+          "all_gold_kept_of_pool": 0.75,
+          "gold_recall": 0.8924302788844621,
+          "passages_kept": 0.417,
+          "tokens_kept": 0.433072097346684
+        },
+        {
+          "threshold": 0.75,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.71,
+          "all_gold_kept_of_pool": 0.71,
+          "gold_recall": 0.8745019920318725,
+          "passages_kept": 0.381,
+          "tokens_kept": 0.39721805482746164
+        },
+        {
+          "threshold": 0.8,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.64,
+          "all_gold_kept_of_pool": 0.64,
+          "gold_recall": 0.8406374501992032,
+          "passages_kept": 0.3315,
+          "tokens_kept": 0.34887389815499853
+        },
+        {
+          "threshold": 0.85,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.525,
+          "all_gold_kept_of_pool": 0.525,
+          "gold_recall": 0.7729083665338645,
+          "passages_kept": 0.2675,
+          "tokens_kept": 0.2830310726256891
+        },
+        {
+          "threshold": 0.9,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.25,
+          "all_gold_kept_of_pool": 0.25,
+          "gold_recall": 0.5717131474103586,
+          "passages_kept": 0.173,
+          "tokens_kept": 0.18301963343568253
+        },
+        {
+          "threshold": 0.95,
+          "questions": 200,
+          "questions_with_gold_in_pool": 200,
+          "all_gold_kept": 0.035,
+          "all_gold_kept_of_pool": 0.035,
+          "gold_recall": 0.12151394422310757,
+          "passages_kept": 0.034,
+          "tokens_kept": 0.037727107012388066
+        }
+      ]
+    }
+  }
+}

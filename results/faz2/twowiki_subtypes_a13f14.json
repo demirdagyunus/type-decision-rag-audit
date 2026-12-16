@@ -1,0 +1,233 @@
+{
+  "tag": "a13f14",
+  "filter_threshold": 0.35,
+  "p4o_filter_threshold": 0.5,
+  "top_k": 10,
+  "filter_prompt": "bridge",
+  "p4_context_check": {
+    "compared": 375,
+    "mismatched": 0
+  },
+  "generators": {
+    "small": {
+      "P4": {
+        "comparison": {
+          "n": 70,
+          "em_p0": 0.32857142857142857,
+          "em_pipeline": 0.3142857142857143,
+          "delta_em": -0.014285714285714285,
+          "delta_em_ci95": [
+            -0.1,
+            0.07142857142857142
+          ],
+          "all_gold_kept": 1.0,
+          "em_when_gold_lost": null,
+          "em_p0_when_gold_lost": null,
+          "gold_lost_n": 0
+        },
+        "compositional": {
+          "n": 130,
+          "em_p0": 0.2,
+          "em_pipeline": 0.27692307692307694,
+          "delta_em": 0.07692307692307693,
+          "delta_em_ci95": [
+            0.015384615384615385,
+            0.14615384615384616
+          ],
+          "all_gold_kept": 0.9615384615384616,
+          "em_when_gold_lost": 0.2,
+          "em_p0_when_gold_lost": 0.0,
+          "gold_lost_n": 5
+        },
+        "inference": {
+          "n": 35,
+          "em_p0": 0.0,
+          "em_pipeline": 0.08571428571428572,
+          "delta_em": 0.08571428571428572,
+          "delta_em_ci95": [
+            0.0,
+            0.2
+          ],
+          "all_gold_kept": 0.9714285714285714,
+          "em_when_gold_lost": 0.0,
+          "em_p0_when_gold_lost": 0.0,
+          "gold_lost_n": 1
+        },
+        "bridge_comparison": {
+          "n": 65,
+          "em_p0": 0.7230769230769231,
+          "em_pipeline": 0.7692307692307693,
+          "delta_em": 0.046153846153846156,
+          "delta_em_ci95": [
+            -0.07692307692307693,
+            0.16923076923076924
+          ],
+          "all_gold_kept": 0.9846153846153847,
+          "em_when_gold_lost": 1.0,
+          "em_p0_when_gold_lost": 0.0,
+          "gold_lost_n": 1
+        },
+        "all": {
+          "n": 300,
+          "em_p0": 0.32,
+          "em_pipeline": 0.37,
+          "delta_em": 0.05,
+          "delta_em_ci95": [
+            0.006666666666666667,
+            0.09333333333333334
+          ],
+          "all_gold_kept": 0.9766666666666667,
+          "em_when_gold_lost": 0.2857142857142857,
+          "em_p0_when_gold_lost": 0.0,
+          "gold_lost_n": 7
+        }
+      }
+    },
+    "large": {
+      "P4": {
+        "comparison": {
+          "n": 70,
+          "em_p0": 0.8571428571428571,
+          "em_pipeline": 0.8714285714285714,
+          "delta_em": 0.014285714285714285,
+          "delta_em_ci95": [
+            -0.02857142857142857,
+            0.05714285714285714
+          ],
+          "all_gold_kept": 1.0,
+          "em_when_gold_lost": null,
+          "em_p0_when_gold_lost": null,
+          "gold_lost_n": 0
+        },
+        "compositional": {
+          "n": 130,
+          "em_p0": 0.4076923076923077,
+          "em_pipeline": 0.38461538461538464,
+          "delta_em": -0.023076923076923078,
+          "delta_em_ci95": [
+            -0.07692307692307693,
+            0.023076923076923078
+          ],
+          "all_gold_kept": 0.9615384615384616,
+          "em_when_gold_lost": 0.0,
+          "em_p0_when_gold_lost": 0.2,
+          "gold_lost_n": 5
+        },
+        "inference": {
+          "n": 35,
+          "em_p0": 0.4,
+          "em_pipeline": 0.45714285714285713,
+          "delta_em": 0.05714285714285714,
+          "delta_em_ci95": [
+            -0.08571428571428572,
+            0.2
+          ],
+          "all_gold_kept": 0.9714285714285714,
+          "em_when_gold_lost": 0.0,
+          "em_p0_when_gold_lost": 0.0,
+          "gold_lost_n": 1
+        },
+        "bridge_comparison": {
+          "n": 65,
+          "em_p0": 0.7846153846153846,
+          "em_pipeline": 0.8,
+          "delta_em": 0.015384615384615385,
+          "delta_em_ci95": [
+            -0.07692307692307693,
+            0.1076923076923077
+          ],
+          "all_gold_kept": 0.9846153846153847,
+          "em_when_gold_lost": 1.0,
+          "em_p0_when_gold_lost": 1.0,
+          "gold_lost_n": 1
+        },
+        "all": {
+          "n": 300,
+          "em_p0": 0.5933333333333334,
+          "em_pipeline": 0.5966666666666667,
+          "delta_em": 0.0033333333333333335,
+          "delta_em_ci95": [
+            -0.03,
+            0.04
+          ],
+          "all_gold_kept": 0.9766666666666667,
+          "em_when_gold_lost": 0.14285714285714285,
+          "em_p0_when_gold_lost": 0.2857142857142857,
+          "gold_lost_n": 7
+        }
+      },
+      "P4o": {
+        "comparison": {
+          "n": 70,
+          "em_p0": 0.8571428571428571,
+          "em_pipeline": 0.014285714285714285,
+          "delta_em": -0.8428571428571429,
+          "delta_em_ci95": [
+            -0.9146428571428571,
+            -0.7571428571428571
+          ],
+          "all_gold_kept": 0.0,
+          "em_when_gold_lost": 0.014285714285714285,
+          "em_p0_when_gold_lost": 0.8571428571428571,
+          "gold_lost_n": 70
+        },
+        "compositional": {
+          "n": 130,
+          "em_p0": 0.4076923076923077,
+          "em_pipeline": 0.05384615384615385,
+          "delta_em": -0.35384615384615387,
+          "delta_em_ci95": [
+            -0.43846153846153846,
+            -0.2692307692307692
+          ],
+          "all_gold_kept": 0.015384615384615385,
+          "em_when_gold_lost": 0.046875,
+          "em_p0_when_gold_lost": 0.40625,
+          "gold_lost_n": 128
+        },
+        "inference": {
+          "n": 35,
+          "em_p0": 0.4,
+          "em_pipeline": 0.11428571428571428,
+          "delta_em": -0.2857142857142857,
+          "delta_em_ci95": [
+            -0.45714285714285713,
+            -0.11428571428571428
+          ],
+          "all_gold_kept": 0.17142857142857143,
+          "em_when_gold_lost": 0.034482758620689655,
+          "em_p0_when_gold_lost": 0.41379310344827586,
+          "gold_lost_n": 29
+        },
+        "bridge_comparison": {
+          "n": 65,
+          "em_p0": 0.7846153846153846,
+          "em_pipeline": 0.0,
+          "delta_em": -0.7846153846153846,
+          "delta_em_ci95": [
+            -0.8769230769230769,
+            -0.676923076923077
+          ],
+          "all_gold_kept": 0.0,
+          "em_when_gold_lost": 0.0,
+          "em_p0_when_gold_lost": 0.7846153846153846,
+          "gold_lost_n": 65
+        },
+        "all": {
+          "n": 300,
+          "em_p0": 0.5933333333333334,
+          "em_pipeline": 0.04,
+          "delta_em": -0.5533333333333333,
+          "delta_em_ci95": [
+            -0.6066666666666667,
+            -0.49333333333333335
+          ],
+          "all_gold_kept": 0.02666666666666667,
+          "em_when_gold_lost": 0.0273972602739726,
+          "em_p0_when_gold_lost": 0.5993150684931506,
+          "gold_lost_n": 292
+        }
+      }
+    }
+  }
+}

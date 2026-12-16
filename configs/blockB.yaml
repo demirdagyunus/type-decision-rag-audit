@@ -1,0 +1,159 @@
+# Block B — Jev vs LLM head-to-head.
+# Providers, quantizations and prices are pinned by `jevbench probe-models` into
+# configs/model_capabilities.json; the values here are the fallback until that runs.
+# `fraction` scales the subset per variant. The budget guard refuses to start a run
+# that would push the total past budget_usd.
+seed: 42
+# 16 -> 20 on 2026-11-27, approved by the author: A1/A2 grown to 100 units (roadmap 1.2).
+budget_usd: 20.0
+# Equivalence needs the 90% CI of (model − Jev) inside ±margin, in the role's own metric.
+equivalence_margin: 0.05
+m2_samples: 10
+repeats: 5
+paraphrases: 5
+robustness_items: 50
+dev_fraction: 0.3
+warmup_calls: 1
+concurrency: 16
+
+# Decisions per role on the full subset.
+subset:
+  # Every model, Jev included, runs on exactly these items.
+  # 100 since 2026-11-27 (roadmap 1.2): the 30 queries of the first run plus 70 drawn by
+  # `b freeze-subset`; ids in data/subsets/blockB_test.json.
+  a1_rerank: {dataset: scifact, retriever: bm25, queries: 100, top_k: 10}
+  a2_filter: {questions: 100}
+  a3a: {questions: 200}
+  a3b: {per_class: 100}
+  a4_abstention: {squad: 100, hotpot: 50}
+  a5_groundedness: {answers: 50}
+
+# Items per request for V2. a1/a2/a5 group by query or answer instead.
+batch_size:
+  a1_rerank: 20
+  a2_filter: 10
+  a3a: 20
+  a3b: 20
+  a4_abstention: 5
+  a5_groundedness: 20
+
+# `tune: true` marks the one model per family that prompt tuning runs on.
+models:
+  - id: qwen/qwen3-14b
+    family: qwen
+    tier: small-open
+    prob_method: m1
+    provider: NextBit
+    quantization: int4
+    price_in_per_m: 0.10
+    price_out_per_m: 0.40
+    tune: false
+    variants: {V1: 1.0}
+  - id: qwen/qwen3-30b-a3b-instruct-2507
+    family: qwen
+    tier: mid-open
+    # DekaLLM is the only provider returning logprobs and was rate-limited upstream.
+    # Nebius serves the model but without logprobs, so this row is the decision only.
+    prob_method: m1
+    provider: Nebius
+    quantization: fp8
+    price_in_per_m: 0.10
+    price_out_per_m: 0.40
+    tune: false
+    variants: {V1: 1.0}
+  - id: openai/gpt-oss-120b
+    family: gpt-oss
+    tier: moe-open
+    prob_method: m1
+    provider: Cerebras   # DekaLLM until 2026-11-27 (stopped serving the model)
+    quantization: fp16
+    price_in_per_m: 0.35
+    price_out_per_m: 0.75
+    tune: false
+    variants: {V1: 1.0}
+  - id: meta-llama/llama-3.3-70b-instruct
+    family: llama
+    tier: large-open
+    prob_method: m1
+    provider: AkashML
+    quantization: fp8
+    price_in_per_m: 0.20
+    price_out_per_m: 0.64
+    tune: false
+    variants: {V1: 1.0}
+  - id: anthropic/claude-haiku-5.5
+    family: claude
+    tier: cheap-api
+    prob_method: m2
+    provider: Anthropic
+    quantization: null
+    price_in_per_m: 0.10
+    price_out_per_m: 0.50
+    # V4 (10 samples) needs a temperature the provider does not support, so the
+    # samples would not vary. The decision is the V1 call; calibration stays blank.
+    tune: false
+    variants: {V1: 1.0}
+  - id: openai/gpt-5.4-nano
+    family: gpt5
+    tier: cheap-api
+    prob_method: m2
+    provider: OpenAI
+    quantization: null
+    price_in_per_m: 0.10
+    price_out_per_m: 0.625
+    tune: false
+    variants: {V1: 1.0}
+  - id: anthropic/claude-sonnet-5.5
+    family: claude
+    tier: mid
+    prob_method: m2
+    provider: Anthropic
+    quantization: null
+    price_in_per_m: 2.00
+    price_out_per_m: 10.00
+    tune: false
+    variants: {V1: 1.0}
+  - id: anthropic/claude-opus-5.5
+    family: claude
+    tier: frontier
+    prob_method: m2
+    provider: Anthropic
+    quantization: null
+    price_in_per_m: 4.00
+    price_out_per_m: 20.00
+    tune: false
+    robustness: false
+    variants: {V1: 1.0}
+
+# Jev runs live on the same subset. With `variants: {}` its V1 rows are copied from the
+# Block A test logs instead, which drops items Block A logged as invalid.
+jev:
+  id: typesafe/jev-1.14
+  price_in_per_m: 0.042
+  variants: {V1: 1.0}
+  robustness: false
+
+# Open decision models on the same Decisions API as Jev (POST /api/alpha/decisions).
+# Verified 2026-11-27 against /api/v1/models/<id>/endpoints and live calls: Clef accepts
+# the Noul, Choice and Score primitives with the same request and response schema as Jev,
+# so no adapter is needed. Each runs live on the Jev subset; `decisions_provider` pins one
+# provider (allow_fallbacks=false) so every row comes from the same endpoint.
+# The response `model` field is not a dated snapshot for Clef (it echoes the requested id),
+# so provider and the verification date are the version record.
+decision_models:
+  - id: cloudflare/clef-flash
+    family: clef
+    tier: open-decision-9b
+    decisions_provider: Cloudflare   # first-party; DeepInfra (fp8) is 0.019 at a 50% promotion
+    price_in_per_m: 0.038
+    price_verified: "2026-11-27"
+    variants: {V1: 1.0}
+    robustness: false
+  - id: cloudflare/clef
+    family: clef
+    tier: open-decision-27b
+    decisions_provider: Cloudflare
+    price_in_per_m: 0.24
+    price_verified: "2026-11-27"
+    variants: {V1: 1.0}
+    robustness: false

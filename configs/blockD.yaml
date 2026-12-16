@@ -1,0 +1,45 @@
+# Block D — serving. Measurements are one factor at a time around a small baseline.
+# The plan's soak is 30–60 minutes; this run uses soak_seconds so the drift
+# comparison stays inside the budget and the session.
+seed: 42
+budget_usd: 3.0
+jev:
+  id: typesafe/jev-1.14
+  price_in_per_m: 0.042
+
+baseline:
+  chunks: 5
+  chunk_tokens: 200
+  questions: 1
+  primitive: noul
+  repeats: 16
+
+sweeps:
+  chunks: [1, 5, 20, 50]
+  chunk_tokens: 200
+  token_targets: [1000, 4000, 16000, 30000]
+  question_counts: [1, 5, 20, 50]
+  primitives: [noul, choice2, choice10, score]
+  repeats: 8
+
+cold_idle_s: 20
+concurrency_levels: [1, 8, 32, 64, 128]
+waves: 2
+soak_seconds: 180
+soak_concurrency: 4
+burst_idle_s: 15
+burst_concurrency: 64
+# Soak projection assumes the server can answer this fast. Faster than this
+# only makes the estimate higher, so the cap check stays conservative.
+soak_min_latency_s: 0.1
+
+batch_chunks: 50
+batch_chunk_tokens: 120
+batch_groups: 5
+consistency_repeats: 10
+context_limit_tokens: 80000
+timeout_s: 0.01
+context_window_tokens: 32000
+# Decision-step bar from the plan's go/no-go template (K6, K7).
+p95_limit_ms: 800
+soak_error_limit: 0.005

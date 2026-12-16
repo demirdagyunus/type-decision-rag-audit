@@ -1,0 +1,19 @@
+{
+  "openai/gpt-oss-120b": {
+    "pinned_now": {
+      "provider": "Cerebras",
+      "quantization": "fp16",
+      "since": "2026-11-27"
+    },
+    "history": [
+      {
+        "provider": "DekaLLM",
+        "quantization": "bf16",
+        "price_in_per_m": 0.03,
+        "price_out_per_m": 0.18,
+        "used_until": "2026-11-27",
+        "note": "DekaLLM stopped serving the model (404 on 2026-11-27). Block B rows before that date in a3a/a3b/a4/a5 come from it."
+      }
+    ]
+  }
+}

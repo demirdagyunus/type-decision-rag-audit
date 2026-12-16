@@ -1,0 +1,11 @@
+# A4 — Answerability / abstention
+role: a4_abstention
+seed: 42
+dev_size: 50
+test_size: 500                 # SQuAD 2.0, balanced answerable / unanswerable
+hotpot_ablation_per_class: 250 # gold-present vs gold-removed
+risk_target: 0.05
+coverage_thresholds: [0.5, 0.6, 0.7, 0.8, 0.9, 0.95]
+concurrency: 16
+warmup_calls: 20
+regression_subset: 100

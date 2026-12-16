@@ -1,0 +1,128 @@
+{
+  "qwen/qwen3-14b": {
+    "model": "qwen/qwen3-14b",
+    "provider": "NextBit",
+    "quantization": "int4",
+    "price_in_per_m": 0.09999999999999999,
+    "price_out_per_m": 0.22,
+    "supports": {
+      "temperature": true,
+      "seed": true,
+      "logprobs": true,
+      "top_logprobs": true,
+      "reasoning": true,
+      "structured_outputs": true
+    }
+  },
+  "qwen/qwen3-30b-a3b-instruct-2507": {
+    "model": "qwen/qwen3-30b-a3b-instruct-2507",
+    "provider": "Nebius",
+    "quantization": "fp8",
+    "price_in_per_m": 0.1,
+    "price_out_per_m": 0.4,
+    "supports": {
+      "temperature": true,
+      "seed": true,
+      "logprobs": false,
+      "top_logprobs": false,
+      "reasoning": false,
+      "structured_outputs": true
+    }
+  },
+  "openai/gpt-oss-120b": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "Cerebras",
+    "quantization": "fp16",
+    "price_in_per_m": 0.35,
+    "price_out_per_m": 0.75,
+    "supports": {
+      "temperature": true,
+      "seed": true,
+      "logprobs": true,
+      "top_logprobs": true,
+      "reasoning": true,
+      "structured_outputs": true
+    },
+    "reasoning_mode": "minimal",
+    "reasoning_note": "enabled:false and effort:none return 400: reasoning is mandatory and cannot be disabled. effort:minimal is accepted."
+  },
+  "meta-llama/llama-3.3-70b-instruct": {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "provider": "AkashML",
+    "quantization": "fp8",
+    "price_in_per_m": 0.19999999999999998,
+    "price_out_per_m": 0.52,
+    "supports": {
+      "temperature": true,
+      "seed": true,
+      "logprobs": true,
+      "top_logprobs": true,
+      "reasoning": false,
+      "structured_outputs": true
+    }
+  },
+  "anthropic/claude-haiku-5.5": {
+    "model": "anthropic/claude-haiku-5.5",
+    "provider": "Anthropic",
+    "quantization": "unknown",
+    "price_in_per_m": 0.09999999999999999,
+    "price_out_per_m": 0.5,
+    "supports": {
+      "temperature": false,
+      "seed": false,
+      "logprobs": false,
+      "top_logprobs": false,
+      "reasoning": true,
+      "structured_outputs": true
+    }
+  },
+  "openai/gpt-5.4-nano": {
+    "model": "openai/gpt-5.4-nano",
+    "provider": "OpenAI",
+    "quantization": "unknown",
+    "price_in_per_m": 0.09999999999999999,
+    "price_out_per_m": 0.625,
+    "supports": {
+      "temperature": false,
+      "seed": true,
+      "logprobs": false,
+      "top_logprobs": false,
+      "reasoning": true,
+      "structured_outputs": true
+    }
+  },
+  "anthropic/claude-sonnet-5.5": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "Anthropic",
+    "quantization": "unknown",
+    "price_in_per_m": 2.0,
+    "price_out_per_m": 10.0,
+    "supports": {
+      "temperature": false,
+      "seed": false,
+      "logprobs": false,
+      "top_logprobs": false,
+      "reasoning": true,
+      "structured_outputs": true
+    },
+    "reasoning_mode": "minimal",
+    "reasoning_note": "probe-call: enabled:false and effort:none return 400 (reasoning is mandatory). effort:minimal returns 200 with no reasoning tokens."
+  },
+  "anthropic/claude-opus-5.5": {
+    "model": "anthropic/claude-opus-5.5",
+    "provider": "Anthropic",
+    "quantization": "unknown",
+    "price_in_per_m": 4.0,
+    "price_out_per_m": 20.0,
+    "supports": {
+      "temperature": false,
+      "seed": false,
+      "logprobs": false,
+      "top_logprobs": false,
+      "reasoning": true,
+      "structured_outputs": true
+    },
+    "reasoning_mode": "minimal",
+    "reasoning_note": "Same Anthropic rejection as Sonnet in the Block B logs (reasoning cannot be disabled). Uses the effort:minimal setting Sonnet accepted."
+  }
+}

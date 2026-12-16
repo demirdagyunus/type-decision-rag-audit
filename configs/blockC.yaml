@@ -1,0 +1,102 @@
+# Block C — end-to-end RAG cost. The 10-passage HotpotQA pool stands in for
+# top-50 then top-10. NQ is omitted: it needs a Wikipedia index.
+seed: 42
+budget_usd: 4.0
+concurrency: 8
+questions: 100
+unanswerable: 25
+max_answer_tokens: 64
+
+generators:
+  small: qwen/qwen3-30b-a3b-instruct-2507
+  large: anthropic/claude-sonnet-5.5
+
+decision_llm: anthropic/claude-haiku-5.5
+judge_llm: anthropic/claude-haiku-5.5
+
+jev:
+  id: typesafe/jev-1.14
+  price_in_per_m: 0.042
+
+# Open decision model for P3o/P4o (roadmap 1.1), same Decisions API and request as Jev,
+# pinned to Cloudflare without fallback. Price verified 2026-11-27 (see blockB.yaml).
+open_decision:
+  id: cloudflare/clef-flash
+  provider: Cloudflare
+  price_in_per_m: 0.038
+
+# v2 (plan 10.1). v1 used top-5, filter 0.5, abstain 0.5 and P(small) >= 0.5; those
+# logs are in runs/_archive/blockC-v1. top-5 kept both supporting passages for only
+# half the questions, and every routing probability sat above 0.69.
+thresholds:
+  filter: 0.3
+  abstain: 0.4
+  # Large when P(large) reaches this. Set from results/blockC/calibration.md.
+  route_large: 0.15
+
+# tier: GENERATOR_TIER with context. multi_hop: QUERY_TYPE on the question alone.
+# On dev, tier never moved EM at any threshold; multi_hop matched all-large at 0.15.
+route_question: multi_hop
+
+rerank:
+  # relevance, max or mean of (relevance / 3, P(bridge)). Set from the dev calibration:
+  # adding P(bridge) lowered the all-supporting-kept rate at top-8 (77.5% -> 70-72.5%).
+  combine: relevance
+
+context_top_k:
+  baseline: 10
+  reranked: 8
+
+calibration:
+  questions: 40
+  projected_usd: 0.4
+
+# Larger, independent test sets and a second multi-hop dataset. Every threshold for these
+# runs is read from results/blockC/calibration_<dataset>.json (`jevbench c calibrate-suite`),
+# which is computed on the dev split only.
+expansion:
+  budget_usd: 30.0
+  budget_prefix: cx_
+  datasets:
+    hotpotqa: {dev: 50, dev_unanswerable: 15, test: 300, unanswerable: 75}
+    2wiki: {dev: 50, dev_unanswerable: 15, test: 300, unanswerable: 75}
+  grid:
+    prompts: [standard, bridge]
+    top_k: [5, 8, 10]
+    filter: [0.2, 0.3, 0.4, 0.5]
+    abstain: [0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7]
+  calibration_projected_usd: 0.6
+
+# Controlled evidence-loss experiment (`jevbench c evidence`). Same answerable test
+# questions in every condition; `large_questions` caps how many also go to G-large.
+evidence:
+  budget_usd: 8.0
+  budget_prefix: ce_
+  top_k: [5, 8, 10]
+  filter: [null, 0.3, 0.5]
+  prompts: [standard, bridge]
+  # 80 -> 200 on 2026-12-15: G-large sample size for the paper (the first 80 replay from cache).
+  large_questions: 200
+  large_conditions:
+    - {top_k: 10, filter: null, prompt: standard}
+    - {top_k: 5, filter: null, prompt: standard}
+    - {top_k: 5, filter: 0.5, prompt: standard}
+    - {top_k: 8, filter: 0.3, prompt: standard}
+    - {top_k: 8, filter: 0.3, prompt: bridge}
+
+# Local compute, priced separately from API spend. The cross-encoder (P2) runs on this
+# machine; its measured wall time is priced at each hourly rate, assuming the hardware is
+# fully used. A dedicated GPU would finish faster, so those rows are an upper bound.
+compute_cost:
+  local_device: "Apple Silicon laptop (MPS)"
+  usd_per_hour:
+    laptop_amortised: 0.10      # ~$2,500 over 3 years at 8 h/day
+    cloud_cpu_c7i_2xlarge: 0.357
+    cloud_gpu_g5_xlarge: 1.006
+  headline: cloud_gpu_g5_xlarge
+
+cost_model:
+  retrieval_per_query_usd: 0.0001
+  # Headline tables use the middle scenario. The report also shows all three.
+  human_handoff_usd: [0.5, 2.0, 5.0]
+  jev_price_multipliers: [1, 2, 5, 10]
